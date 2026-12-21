@@ -1,0 +1,584 @@
+<!DOCTYPE html>
+<html lang="id">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Daftar Alamat | SisaHUB</title>
+    <link rel="stylesheet" href="umum.css">
+    <link rel="stylesheet" href="daftar-alamat.css">
+
+    <script src="model-tampilan.js" defer></script>
+</head>
+
+<body class="farel-body">
+    <!-- HEADER -->
+    <header class="farel-header">
+        <a class="farel-logo" href="../../SisaHUB-Nazhif/SisaHUB-Nazhif-Beranda/Nazhif/index.html">
+            <img src="../assets/logo.png" alt="Logo SisaHUB">
+            <h1>Sisa<span>HUB</span></h1>
+        </a>
+
+        <div class="farel-search">
+            <span aria-hidden="true">⌕</span>
+            <input type="text" placeholder="Cari barang sisa produksi..." aria-label="Cari barang">
+        </div>
+
+        <div class="farel-icons">
+            <a href="../../SisaHUB-Nazhif/SisaHUB-Nazhif-Beranda/Nazhif/keranjang.html" aria-label="Keranjang"><img src="../assets/cart.svg" alt=""></a>
+            <a href="../../SisaHUB-Seno-Notifikasi/seno/notifikasi.html" aria-label="Notifikasi"><img src="../assets/bell.svg" alt=""></a>
+            <a href="../../SisaHUB-Seno-Notifikasi/seno/chat.html" aria-label="Pesan"><img src="../assets/mail.svg" alt=""></a>
+        </div>
+
+        <a class="farel-user" href="profil.html">
+            <img src="../../asset/pp.jpg" alt="Foto Farel">
+            <span>User</span>
+        </a>
+    </header>
+
+    <main class="farel-main">
+        <aside class="farel-sidebar">
+            <div class="farel-sidebar-user">
+                <img src="../../asset/pp.jpg" alt="Foto Farel">
+                <div>
+                    <h3>User</h3>
+                    <p>Pengguna SisaHUB</p>
+                </div>
+            </div>
+
+            <div class="farel-sidebar-info">
+                <div class="farel-service-card">
+                    <h3>Seller Centre</h3>
+                    <p>Kelola barang sisa produksi yang ingin kamu jual.</p>
+                    <a href="../../SisaHUB-SellerCenter/index.html">Kelola Penjualan →</a>
+                </div>
+
+                <div class="farel-service-card">
+                    <h3>Customer Service</h3>
+                    <p>Hubungi kami jika membutuhkan bantuan.</p>
+                    <a href="../../SisaHub-CustomerService/index.html">Pusat Bantuan →</a>
+                </div>
+            </div>
+        </aside>
+
+        <section class="farel-profile">
+            <nav class="farel-tabs" aria-label="Pengaturan profil">
+                <a href="profil.html">Biodata Diri</a>
+                <a href="daftar-alamat.html" class="selected" aria-current="page">Daftar Alamat</a>
+                <a href="pembayaran.html">Pembayaran</a>
+                <a href="rekening-bank.html">Rekening Bank</a>
+                <a href="notifikasi.html">Notifikasi</a>
+                <a href="model-tampilan.html">Mode Tampilan</a>
+                <a href="keamanan.html">Keamanan</a>
+            </nav>
+
+            <section class="farel-address-content">
+                <!-- Modal tambah/ubah alamat -->
+                <div class="farel-modal-overlay" id="addressModal" role="dialog" aria-modal="true"
+                    aria-labelledby="judulModal" aria-hidden="true">
+                    <div class="farel-address-form" id="addressForm">
+                        <div class="farel-modal-header">
+                            <h2 id="judulModal">Tambah Alamat</h2>
+                            <button type="button" id="tutupModal" aria-label="Tutup pop-up">&times;</button>
+                        </div>
+
+                        <h3 id="subjudulForm">Tambah Alamat Baru</h3>
+                        <p>Lengkapi informasi alamat pengiriman kamu.</p>
+
+                        <form id="formAlamat">
+                            <div class="farel-form-group">
+                                <label for="labelAlamat">Label Alamat</label>
+                                <select id="labelAlamat" required>
+                                    <option value="">Pilih label</option>
+                                    <option value="Rumah">Rumah</option>
+                                    <option value="Kantor">Kantor</option>
+                                    <option value="Lainnya">Lainnya</option>
+                                </select>
+                            </div>
+
+                            <div class="farel-form-group">
+                                <label for="namaPenerima">Nama Penerima</label>
+                                <input type="text" id="namaPenerima" placeholder="Masukkan nama penerima" required>
+                            </div>
+
+                            <div class="farel-form-group">
+                                <label for="nomorHP">Nomor HP</label>
+                                <input type="tel" id="nomorHP" placeholder="Masukkan nomor HP" inputmode="tel" required>
+                            </div>
+
+                            <div class="farel-form-group">
+                                <label for="provinsi">Provinsi</label>
+                                <input type="text" id="provinsi" placeholder="Masukkan provinsi" required>
+                            </div>
+
+                            <div class="farel-form-group">
+                                <label for="kota">Kota / Kabupaten</label>
+                                <input type="text" id="kota" placeholder="Masukkan kota atau kabupaten" required>
+                            </div>
+
+                            <div class="farel-form-group">
+                                <label for="kecamatan">Kecamatan</label>
+                                <input type="text" id="kecamatan" placeholder="Masukkan kecamatan" required>
+                            </div>
+
+                            <div class="farel-form-group">
+                                <label for="kodePos">Kode Pos</label>
+                                <input type="text" id="kodePos" placeholder="Masukkan kode pos" inputmode="numeric"
+                                    required>
+                            </div>
+
+                            <div class="farel-form-group">
+                                <label for="alamatLengkap">Alamat Lengkap</label>
+                                <textarea id="alamatLengkap"
+                                    placeholder="Nama jalan, nomor rumah, RT/RW, dan detail lainnya"
+                                    required></textarea>
+                            </div>
+
+                            <label class="farel-main-address" for="alamatUtama">
+                                <input type="checkbox" id="alamatUtama">
+                                Jadikan sebagai alamat utama
+                            </label>
+
+                            <div class="farel-form-actions">
+                                <button type="button" id="batalAlamat">Batal</button>
+                                <button type="submit" id="simpanAlamat">Simpan Alamat</button>
+                            </div>
+                        </form>
+                    </div>
+                </div>
+
+                <!-- Modal konfirmasi alamat utama -->
+                <div class="farel-modal-overlay" id="confirmModal" role="dialog" aria-modal="true"
+                    aria-labelledby="judulKonfirmasi" aria-hidden="true">
+                    <div class="farel-confirm-box">
+                        <div class="farel-modal-header">
+                            <h2 id="judulKonfirmasi">Konfirmasi Alamat</h2>
+                            <button type="button" id="tutupKonfirmasi" aria-label="Tutup pop-up">&times;</button>
+                        </div>
+                        <div class="farel-confirm-content">
+                            <div class="farel-confirm-icon" aria-hidden="true"></div>
+                            <h3>Jadikan Alamat Utama?</h3>
+                            <p>Alamat ini akan digunakan sebagai alamat utama pengiriman kamu. Alamat utama sebelumnya
+                                akan berubah menjadi alamat biasa.</p>
+                        </div>
+                        <div class="farel-form-actions">
+                            <button type="button" id="batalKonfirmasi">Batal</button>
+                            <button type="button" id="yaJadikanUtama">Ya, Jadikan</button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Modal konfirmasi hapus alamat -->
+                <div class="farel-modal-overlay" id="deleteModal" role="dialog" aria-modal="true"
+                    aria-labelledby="judulHapus" aria-hidden="true">
+                    <div class="farel-confirm-box">
+                        <div class="farel-modal-header">
+                            <h2 id="judulHapus">Hapus Alamat</h2>
+                            <button type="button" id="tutupHapus" aria-label="Tutup pop-up">&times;</button>
+                        </div>
+                        <div class="farel-confirm-content">
+                            <div class="farel-confirm-icon" aria-hidden="true">⚠️</div>
+                            <h3>Yakin ingin menghapus alamat ini?</h3>
+                            <p>Alamat yang dihapus tidak akan muncul lagi di daftar alamat.</p>
+                        </div>
+                        <div class="farel-form-actions">
+                            <button type="button" id="batalHapus">Batal</button>
+                            <button type="button" id="yaHapusAlamat">Ya, Hapus</button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Pencarian dan tombol tambah -->
+                <div class="farel-address-header">
+                    <input type="search" id="cariAlamat"
+                        placeholder="Cari nama alamat / kota / kecamatan tujuan pengiriman" aria-label="Cari alamat">
+                    <button type="button" class="farel-add-address" id="tambahAlamat">
+                        + Tambah Alamat Baru
+                    </button>
+                </div>
+
+                <div id="daftarAlamat" aria-live="polite">
+                    <!-- Kartu alamat dibuat melalui JavaScript -->
+                </div>
+                <p id="alamatKosong" hidden>Belum ada alamat tersimpan.</p>
+                <p id="hasilPencarianKosong" hidden>Alamat yang kamu cari tidak ditemukan.</p>
+            </section>
+        </section>
+    </main>
+
+    <footer class="farel-footer">
+        <div>
+            <h3>Sisa<span>HUB</span></h3>
+            <p>Sisa produksi, jadi nilai baru.</p>
+        </div>
+        <div>
+            <h4>Tentang SisaHUB</h4>
+            <p><a href="../../SisaHUB-Nazhif/SisaHUB-Nazhif-Beranda/Nazhif/index.html">Marketplace barang sisa produksi.</a></p>
+        </div>
+        <div>
+            <h4>Bantuan</h4>
+            <p><a href="../../SisaHub-CustomerService/index.html">Customer Service</a></p>
+        </div>
+    </footer>
+
+    <script>
+        "use strict";
+
+        // Elemen halaman
+        const addressModal = document.getElementById("addressModal");
+        const confirmModal = document.getElementById("confirmModal");
+        const deleteModal = document.getElementById("deleteModal");
+        const formAlamat = document.getElementById("formAlamat");
+        const tempatAlamat = document.getElementById("daftarAlamat");
+        const inputCari = document.getElementById("cariAlamat");
+
+        const tombolTambah = document.getElementById("tambahAlamat");
+        const tombolTutup = document.getElementById("tutupModal");
+        const tombolBatal = document.getElementById("batalAlamat");
+
+        const STORAGE_KEY = "daftarAlamat";
+        let indeksEdit = null;
+        let indeksAlamatDipilih = null;
+        let indeksAlamatDihapus = null;
+
+        // Baca data dari Local Storage dengan perlindungan jika datanya rusak.
+        function ambilDaftarAlamat() {
+            try {
+                const data = JSON.parse(localStorage.getItem(STORAGE_KEY));
+                return Array.isArray(data) ? data : [];
+            } catch (error) {
+                console.error("Data alamat tidak dapat dibaca:", error);
+                return [];
+            }
+        }
+
+        // Simpan data alamat.
+        function simpanDaftarAlamat(data) {
+            try {
+                localStorage.setItem(STORAGE_KEY, JSON.stringify(data));
+                return true;
+            } catch (error) {
+                console.error("Data alamat gagal disimpan:", error);
+                alert("Alamat gagal disimpan. Penyimpanan browser mungkin penuh atau tidak tersedia.");
+                return false;
+            }
+        }
+
+        // Buka dan tutup modal.
+        function bukaModal(modal) {
+            modal.style.display = "flex";
+            modal.setAttribute("aria-hidden", "false");
+            document.body.classList.add("farel-modal-open");
+        }
+
+        function tutupModal(modal) {
+            modal.style.display = "none";
+            modal.setAttribute("aria-hidden", "true");
+
+            const masihAdaModalTerbuka = [addressModal, confirmModal, deleteModal]
+                .some(item => item.style.display === "flex");
+
+            if (!masihAdaModalTerbuka) {
+                document.body.classList.remove("farel-modal-open");
+            }
+        }
+
+        function tutupSemuaModal() {
+            [addressModal, confirmModal, deleteModal].forEach(tutupModal);
+        }
+
+        // Reset form dan mode edit.
+        function resetFormAlamat() {
+            formAlamat.reset();
+            indeksEdit = null;
+            document.getElementById("judulModal").textContent = "Tambah Alamat";
+            document.getElementById("subjudulForm").textContent = "Tambah Alamat Baru";
+            document.getElementById("simpanAlamat").textContent = "Simpan Alamat";
+        }
+
+        function bukaFormTambah() {
+            resetFormAlamat();
+            bukaModal(addressModal);
+            document.getElementById("labelAlamat").focus();
+        }
+
+        // Isi form untuk mengubah alamat yang sudah tersimpan.
+        function bukaFormEdit(index) {
+            const daftarAlamat = ambilDaftarAlamat();
+            const alamat = daftarAlamat[index];
+            if (!alamat) return;
+
+            indeksEdit = index;
+            document.getElementById("labelAlamat").value = alamat.label || "";
+            document.getElementById("namaPenerima").value = alamat.nama || "";
+            document.getElementById("nomorHP").value = alamat.hp || "";
+            document.getElementById("provinsi").value = alamat.provinsi || "";
+            document.getElementById("kota").value = alamat.kota || "";
+            document.getElementById("kecamatan").value = alamat.kecamatan || "";
+            document.getElementById("kodePos").value = alamat.kodePos || "";
+            document.getElementById("alamatLengkap").value = alamat.detail || "";
+            document.getElementById("alamatUtama").checked = Boolean(alamat.utama);
+
+            document.getElementById("judulModal").textContent = "Ubah Alamat";
+            document.getElementById("subjudulForm").textContent = "Perbarui Informasi Alamat";
+            document.getElementById("simpanAlamat").textContent = "Simpan Perubahan";
+
+            bukaModal(addressModal);
+            document.getElementById("labelAlamat").focus();
+        }
+
+        tombolTambah.addEventListener("click", bukaFormTambah);
+
+        tombolTutup.addEventListener("click", function () {
+            tutupModal(addressModal);
+            resetFormAlamat();
+        });
+
+        tombolBatal.addEventListener("click", function () {
+            tutupModal(addressModal);
+            resetFormAlamat();
+        });
+
+        // Klik area gelap di luar kotak modal untuk menutupnya.
+        [addressModal, confirmModal, deleteModal].forEach(modal => {
+            modal.addEventListener("click", function (event) {
+                if (event.target === modal) {
+                    tutupModal(modal);
+                    if (modal === addressModal) resetFormAlamat();
+                }
+            });
+        });
+
+        // Tombol Escape menutup modal yang sedang terbuka.
+        document.addEventListener("keydown", function (event) {
+            if (event.key === "Escape") {
+                tutupSemuaModal();
+                resetFormAlamat();
+            }
+        });
+
+        // Simpan alamat baru atau perubahan alamat.
+        formAlamat.addEventListener("submit", function (event) {
+            event.preventDefault();
+
+            const alamat = {
+                label: document.getElementById("labelAlamat").value.trim(),
+                nama: document.getElementById("namaPenerima").value.trim(),
+                hp: document.getElementById("nomorHP").value.trim(),
+                provinsi: document.getElementById("provinsi").value.trim(),
+                kota: document.getElementById("kota").value.trim(),
+                kecamatan: document.getElementById("kecamatan").value.trim(),
+                kodePos: document.getElementById("kodePos").value.trim(),
+                detail: document.getElementById("alamatLengkap").value.trim(),
+                utama: document.getElementById("alamatUtama").checked
+            };
+
+            let daftarAlamat = ambilDaftarAlamat();
+
+            // Jika alamat baru dipilih sebagai utama, nonaktifkan status utama alamat lain.
+            if (alamat.utama || daftarAlamat.length === 0) {
+                daftarAlamat = daftarAlamat.map(item => ({ ...item, utama: false }));
+                alamat.utama = true;
+            }
+
+            if (indeksEdit !== null) {
+                // Pertahankan status utama lama jika checkbox tidak dicentang.
+                if (!alamat.utama && daftarAlamat[indeksEdit]) {
+                    alamat.utama = Boolean(daftarAlamat[indeksEdit].utama);
+                }
+                daftarAlamat[indeksEdit] = alamat;
+            } else {
+                daftarAlamat.push(alamat);
+            }
+
+            // Pastikan hanya ada satu alamat utama.
+            if (alamat.utama) {
+                daftarAlamat = daftarAlamat.map((item, index) => ({
+                    ...item,
+                    utama: indeksEdit !== null
+                        ? index === indeksEdit
+                        : index === daftarAlamat.length - 1
+                }));
+            }
+
+            if (!simpanDaftarAlamat(daftarAlamat)) return;
+
+            tutupModal(addressModal);
+            resetFormAlamat();
+            renderAlamat();
+        });
+
+        // Tampilkan kartu alamat.
+        function renderAlamat(kataKunci = "") {
+            const daftarAlamat = ambilDaftarAlamat();
+            const kata = kataKunci.trim().toLowerCase();
+
+            tempatAlamat.innerHTML = "";
+
+            const hasil = daftarAlamat
+                .map((alamat, index) => ({ alamat, index }))
+                .sort((a, b) => Number(b.alamat.utama) - Number(a.alamat.utama))
+                .filter(({ alamat }) => {
+                    const teks = [
+                        alamat.label, alamat.nama, alamat.hp, alamat.provinsi,
+                        alamat.kota, alamat.kecamatan, alamat.kodePos, alamat.detail
+                    ].join(" ").toLowerCase();
+
+                    return teks.includes(kata);
+                });
+
+            document.getElementById("alamatKosong").hidden = daftarAlamat.length !== 0;
+            document.getElementById("hasilPencarianKosong").hidden =
+                daftarAlamat.length === 0 || hasil.length !== 0;
+
+            hasil.forEach(({ alamat, index }) => {
+                const kartu = document.createElement("div");
+
+                kartu.className = alamat.utama
+                    ? "farel-address-card is-primary"
+                    : "farel-address-card";
+
+                const info = document.createElement("div");
+                info.className = "farel-address-info";
+
+                const label = document.createElement("div");
+                label.className = "farel-address-label";
+                label.textContent = alamat.label + (alamat.utama ? " (Utama)" : "");
+
+                const nama = document.createElement("h3");
+                nama.textContent = alamat.nama;
+
+                const hp = document.createElement("p");
+                hp.textContent = alamat.hp;
+
+                const detail = document.createElement("p");
+                detail.textContent = [
+                    alamat.detail, alamat.kecamatan, alamat.kota,
+                    alamat.provinsi, alamat.kodePos
+                ].filter(Boolean).join(", ");
+
+                const pin = document.createElement("p");
+                pin.className = "farel-address-pin";
+                pin.textContent = "📍 Alamat Pengiriman";
+
+                const bagianKelola = document.createElement("div");
+                bagianKelola.className = "farel-address-manage";
+
+                const tombolUbah = document.createElement("button");
+                tombolUbah.type = "button";
+                tombolUbah.textContent = "Ubah Alamat";
+                tombolUbah.addEventListener("click", () => bukaFormEdit(index));
+
+                const tombolHapus = document.createElement("button");
+                tombolHapus.type = "button";
+                tombolHapus.textContent = "Hapus";
+                tombolHapus.className = "farel-delete-address";
+                tombolHapus.addEventListener("click", () => konfirmasiHapusAlamat(index));
+
+                bagianKelola.append(tombolUbah, tombolHapus);
+                info.append(label, nama, hp, detail, pin, bagianKelola);
+
+                const aksi = document.createElement("div");
+                aksi.className = "farel-address-actions";
+
+                const tombolPilih = document.createElement("button");
+                tombolPilih.type = "button";
+
+                if (alamat.utama) {
+                    tombolPilih.textContent = "✓";
+                    tombolPilih.className = "farel-address-primary-check";
+                    tombolPilih.setAttribute("aria-label", "Alamat utama");
+                    tombolPilih.disabled = true;
+                } else {
+                    tombolPilih.textContent = "Pilih";
+                    tombolPilih.addEventListener("click", () => {
+                        konfirmasiPilihAlamat(index);
+                    });
+                }
+
+                aksi.append(tombolPilih);
+                kartu.append(info, aksi);
+                tempatAlamat.appendChild(kartu);
+            });
+        }
+
+        // Konfirmasi custom untuk menjadikan alamat utama.
+        function konfirmasiPilihAlamat(index) {
+            indeksAlamatDipilih = index;
+            bukaModal(confirmModal);
+        }
+
+        function jalankanPilihAlamat() {
+            if (indeksAlamatDipilih === null) return;
+
+            const daftarAlamat = ambilDaftarAlamat();
+            if (!daftarAlamat[indeksAlamatDipilih]) return;
+
+            const daftarBaru = daftarAlamat.map((alamat, index) => ({
+                ...alamat,
+                utama: index === indeksAlamatDipilih
+            }));
+
+            if (simpanDaftarAlamat(daftarBaru)) {
+                tutupModal(confirmModal);
+                indeksAlamatDipilih = null;
+                renderAlamat(inputCari.value);
+            }
+        }
+
+        function batalkanPilihAlamat() {
+            indeksAlamatDipilih = null;
+            tutupModal(confirmModal);
+        }
+
+        document.getElementById("yaJadikanUtama").addEventListener("click", jalankanPilihAlamat);
+        document.getElementById("batalKonfirmasi").addEventListener("click", batalkanPilihAlamat);
+        document.getElementById("tutupKonfirmasi").addEventListener("click", batalkanPilihAlamat);
+
+        // Konfirmasi custom untuk menghapus alamat.
+        function konfirmasiHapusAlamat(index) {
+            indeksAlamatDihapus = index;
+            bukaModal(deleteModal);
+        }
+
+        function jalankanHapusAlamat() {
+            if (indeksAlamatDihapus === null) return;
+
+            const daftarAlamat = ambilDaftarAlamat();
+            const alamatDihapus = daftarAlamat[indeksAlamatDihapus];
+            if (!alamatDihapus) return;
+
+            daftarAlamat.splice(indeksAlamatDihapus, 1);
+
+            // Jika alamat utama dihapus, jadikan alamat pertama sebagai utama.
+            if (alamatDihapus.utama && daftarAlamat.length > 0) {
+                daftarAlamat[0].utama = true;
+            }
+
+            if (simpanDaftarAlamat(daftarAlamat)) {
+                tutupModal(deleteModal);
+                indeksAlamatDihapus = null;
+                renderAlamat(inputCari.value);
+            }
+        }
+
+        function batalkanHapusAlamat() {
+            indeksAlamatDihapus = null;
+            tutupModal(deleteModal);
+        }
+
+        document.getElementById("yaHapusAlamat").addEventListener("click", jalankanHapusAlamat);
+        document.getElementById("batalHapus").addEventListener("click", batalkanHapusAlamat);
+        document.getElementById("tutupHapus").addEventListener("click", batalkanHapusAlamat);
+
+        // Pencarian alamat secara langsung.
+        inputCari.addEventListener("input", function () {
+            renderAlamat(inputCari.value);
+        });
+
+        // Render pertama kali saat halaman dibuka.
+        renderAlamat();
+    </script>
+</body>
+
+</html>

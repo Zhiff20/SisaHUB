@@ -1,0 +1,269 @@
+<!DOCTYPE html>
+<html lang="id">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Notifikasi | SisaHUB</title>
+
+    <link rel="stylesheet" href="umum.css">
+    <link rel="stylesheet" href="notifikasi.css">
+
+    <script src="model-tampilan.js" defer></script>
+</head>
+
+<body class="farel-body">
+
+    <!-- HEADER -->
+    <header class="farel-header">
+        <a class="farel-logo" href="../../SisaHUB-Nazhif/SisaHUB-Nazhif-Beranda/Nazhif/index.html">
+            <img src="../assets/logo.png" alt="Logo SisaHUB">
+            <h1>Sisa<span>HUB</span></h1>
+        </a>
+
+        <div class="farel-search">
+            <span aria-hidden="true">⌕</span>
+            <input type="text" placeholder="Cari barang sisa produksi..." aria-label="Cari barang">
+        </div>
+
+        <div class="farel-icons">
+            <a href="../../SisaHUB-Nazhif/SisaHUB-Nazhif-Beranda/Nazhif/keranjang.html" aria-label="Keranjang"><img src="../assets/cart.svg" alt=""></a>
+            <a href="../../SisaHUB-Seno-Notifikasi/seno/notifikasi.html" aria-label="Notifikasi"><img src="../assets/bell.svg" alt=""></a>
+            <a href="../../SisaHUB-Seno-Notifikasi/seno/chat.html" aria-label="Pesan"><img src="../assets/mail.svg" alt=""></a>
+        </div>
+
+        <a class="farel-user" href="profil.html">
+            <img src="../../asset/pp.jpg" alt="Foto Farel">
+            <span>User</span>
+        </a>
+    </header>
+
+    <!-- MAIN -->
+    <main class="farel-main">
+
+        <!-- SIDEBAR -->
+        <aside class="farel-sidebar">
+
+            <div class="farel-sidebar-user">
+                <img src="../../asset/pp.jpg" alt="Foto profil">
+                <div>
+                    <h3>User</h3>
+                    <p>Pengguna SisaHUB</p>
+                </div>
+            </div>
+
+            <div class="farel-sidebar-info">
+
+                <div class="farel-service-card">
+                    <h3>Seller Centre</h3>
+                    <p>Kelola barang sisa produksi yang ingin kamu jual.</p>
+                    <a href="../../SisaHUB-SellerCenter/index.html">
+                        Kelola Penjualan →
+                    </a>
+                </div>
+
+                <div class="farel-service-card">
+                    <h3>Customer Service</h3>
+                    <p>Hubungi kami jika membutuhkan bantuan.</p>
+                    <a href="../../SisaHub-CustomerService/index.html">
+                        Pusat Bantuan →
+                    </a>
+                </div>
+
+            </div>
+        </aside>
+
+        <!-- KONTEN PROFIL -->
+        <section class="farel-profile">
+
+            <!-- NAVIGASI TAB -->
+            <nav class="farel-tabs" aria-label="Pengaturan profil">
+                <a href="profil.html">Biodata Diri</a>
+                <a href="daftar-alamat.html">Daftar Alamat</a>
+                <a href="pembayaran.html">Pembayaran</a>
+                <a href="rekening-bank.html">Rekening Bank</a>
+                <a href="notifikasi.html" class="selected" aria-current="page">Notifikasi</a>
+                <a href="model-tampilan.html">Mode Tampilan</a>
+                <a href="keamanan.html">Keamanan</a>
+            </nav>
+
+            <!-- KONTEN NOTIFIKASI -->
+            <section class="farel-notification-content">
+
+                <!-- BANNER INFORMASI -->
+                <div class="farel-notification-banner" id="bannerInformasi">
+                    <span class="farel-banner-icon">ⓘ</span>
+
+                    <p>
+                        Notifikasi membantu kamu mendapatkan informasi
+                        mengenai keamanan akun dan aktivitas transaksi
+                        SisaHUB. Pastikan pengaturan notifikasi sesuai
+                        kebutuhanmu.
+                    </p>
+
+                    <button type="button" id="tutupBanner" aria-label="Tutup informasi">&times;</button>
+                </div>
+
+                <!-- JUDUL -->
+                <div class="farel-notification-heading">
+                    <h2>Notifikasi</h2>
+                    <p>Atur notifikasi yang ingin kamu terima di sini.</p>
+                </div>
+
+                <!-- TRANSAKSI -->
+                <div class="farel-notification-group">
+
+                    <div class="farel-notification-group-header">
+                        <h3>Transaksi</h3>
+                        <span>E-mail</span>
+                    </div>
+
+                    <!-- TRANSAKSI PEMBELIAN -->
+                    <div class="farel-category-title">
+                        <img class="farel-category-image"
+                            src="https://p16-images-comn-sg.tokopedia-static.net/tos-alisg-i-zr7vqa5nfb-sg/img/notif-center/notification-settings/transaksi_pembelian.png~tplv-zr7vqa5nfb-image.image"
+                            alt="">
+                        <h4>Transaksi Pembelian</h4>
+                    </div>
+
+                    <div class="farel-notification-row">
+                        <span>Menunggu Pembayaran</span>
+                        <label class="farel-toggle">
+                            <input type="checkbox" data-notifikasi="pembelian-pembayaran" checked>
+                            <span class="farel-toggle-slider"></span>
+                        </label>
+                    </div>
+
+                    <div class="farel-notification-row">
+                        <span>Menunggu Konfirmasi</span>
+                        <label class="farel-toggle">
+                            <input type="checkbox" data-notifikasi="pembelian-konfirmasi" checked>
+                            <span class="farel-toggle-slider"></span>
+                        </label>
+                    </div>
+
+                    <div class="farel-notification-row">
+                        <span>Pesanan Diproses</span>
+                        <label class="farel-toggle">
+                            <input type="checkbox" data-notifikasi="pembelian-diproses" checked>
+                            <span class="farel-toggle-slider"></span>
+                        </label>
+                    </div>
+
+                    <div class="farel-notification-row">
+                        <span>Pesanan Dikirim</span>
+                        <label class="farel-toggle">
+                            <input type="checkbox" data-notifikasi="pembelian-dikirim" checked>
+                            <span class="farel-toggle-slider"></span>
+                        </label>
+                    </div>
+
+                    <div class="farel-notification-row">
+                        <span>Pesanan Selesai</span>
+                        <label class="farel-toggle">
+                            <input type="checkbox" data-notifikasi="pembelian-selesai" checked>
+                            <span class="farel-toggle-slider"></span>
+                        </label>
+                    </div>
+
+                    <div class="farel-notification-row">
+                        <span>Pengingat</span>
+                        <label class="farel-toggle">
+                            <input type="checkbox" data-notifikasi="pembelian-pengingat" checked>
+                            <span class="farel-toggle-slider"></span>
+                        </label>
+                    </div>
+                </div>
+
+                <!-- TRANSAKSI PENJUALAN -->
+                <div class="farel-category-title">
+                    <img class="farel-category-image"
+                        src="https://p16-images-comn-sg.tokopedia-static.net/tos-alisg-i-zr7vqa5nfb-sg/img/notif-center/notification-settings/transaksi_penjualan.png~tplv-zr7vqa5nfb-image.image"
+                        alt="">
+                    <h4>Transaksi Penjualan</h4>
+                </div>
+
+                <div class="farel-notification-row">
+                    <span>Pesanan Baru</span>
+                    <label class="farel-toggle">
+                        <input type="checkbox" data-notifikasi="penjualan-baru" checked>
+                        <span class="farel-toggle-slider"></span>
+                    </label>
+                </div>
+
+                <div class="farel-notification-row">
+                    <span>Pesanan Sudah Tiba</span>
+                    <label class="farel-toggle">
+                        <input type="checkbox" data-notifikasi="penjualan-tiba" checked>
+                        <span class="farel-toggle-slider"></span>
+                    </label>
+                </div>
+
+                <div class="farel-notification-row">
+                    <span>Transaksi Selesai</span>
+                    <label class="farel-toggle">
+                        <input type="checkbox" data-notifikasi="penjualan-selesai" checked>
+                        <span class="farel-toggle-slider"></span>
+                    </label>
+                </div>
+                </div>
+
+                </div>
+
+                <!-- PROMO -->
+                <div class="farel-category-title farel-promo-title">
+                    <img class="farel-category-image"
+                        src="https://p16-images-comn-sg.tokopedia-static.net/tos-alisg-i-zr7vqa5nfb-sg/img/notif-center/notification-settings/info.png~tplv-zr7vqa5nfb-image.image"
+                        alt="">
+                    <h4>Promo</h4>
+                </div>
+
+                <div class="farel-notification-row">
+                    <span>Informasi Promo SisaHUB</span>
+                    <label class="farel-toggle">
+                        <input type="checkbox" data-notifikasi="promo-sisahub" checked>
+                        <span class="farel-toggle-slider"></span>
+                    </label>
+                </div>
+
+                </div>
+
+            </section>
+
+        </section>
+
+    </main>
+
+    <!-- FOOTER -->
+    <footer class="farel-footer">
+
+        <div>
+            <h3>Sisa<span>HUB</span></h3>
+            <p>Sisa produksi, jadi nilai baru.</p>
+        </div>
+
+        <div>
+            <h4>Tentang SisaHUB</h4>
+            <p>
+                <a href="../../SisaHUB-Nazhif/SisaHUB-Nazhif-Beranda/Nazhif/index.html">
+                    Marketplace barang sisa produksi.
+                </a>
+            </p>
+        </div>
+
+        <div>
+            <h4>Bantuan</h4>
+            <p>
+                <a href="../../SisaHub-CustomerService/index.html">
+                    Customer Service
+                </a>
+            </p>
+        </div>
+
+    </footer>
+
+    <script src="notifikasi.js"></script>
+
+</body>
+
+</html>

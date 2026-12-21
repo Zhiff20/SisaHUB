@@ -1,0 +1,293 @@
+
+/* =========================================
+   SISAHUB - MODE TAMPILAN
+   ========================================= */
+
+.farel-theme-content {
+    width: 100%;
+    min-height: 430px;
+    padding: 25px 30px 30px;
+    border: 1px solid #E5EAF3;
+    border-top: none;
+    border-radius: 0 0 10px 10px;
+    background: #FFFFFF;
+}
+
+.farel-theme-heading {
+    margin-bottom: 28px;
+}
+
+.farel-theme-heading h2 {
+    margin: 0 0 7px;
+    color: #252B32;
+    font-size: 23px;
+}
+
+.farel-theme-heading p {
+    margin: 0;
+    color: #7A8494;
+    font-size: 14px;
+    line-height: 1.6;
+}
+
+/* PILIHAN TEMA */
+
+.farel-theme-options {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 20px;
+}
+
+.farel-theme-option {
+    display: block;
+    width: 100%;
+    padding: 12px;
+    border: 1px solid #E5EAF3;
+    border-radius: 12px;
+    background: #FFFFFF;
+    text-align: left;
+    cursor: pointer;
+    transition: .2s ease;
+}
+
+.farel-theme-option:hover {
+    border-color: #38A169;
+    transform: translateY(-2px);
+}
+
+.farel-theme-option.active {
+    border: 2px solid #38A169;
+    padding: 11px;
+    background: #F8FCF9;
+}
+
+.farel-theme-option:focus-visible {
+    outline: 3px solid rgba(56, 161, 105, .25);
+    outline-offset: 3px;
+}
+
+/* PREVIEW */
+
+.farel-theme-preview {
+    height: 165px;
+    padding: 10px;
+    overflow: hidden;
+    border-radius: 8px;
+}
+
+.farel-preview-light {
+    background: #F0F3F7;
+}
+
+.farel-preview-dark {
+    background: #101827;
+}
+
+.farel-preview-top {
+    display: flex;
+    align-items: center;
+    gap: 5px;
+    height: 22px;
+    padding: 0 8px;
+    border-radius: 5px 5px 0 0;
+}
+
+.farel-preview-light .farel-preview-top {
+    background: #FFFFFF;
+}
+
+.farel-preview-dark .farel-preview-top {
+    background: #202C3D;
+}
+
+.farel-preview-top span {
+    width: 6px;
+    height: 6px;
+    border-radius: 50%;
+    background: #38A169;
+}
+
+.farel-preview-body {
+    display: flex;
+    gap: 8px;
+    height: 115px;
+    padding: 8px;
+}
+
+.farel-preview-light .farel-preview-body {
+    background: #FFFFFF;
+}
+
+.farel-preview-dark .farel-preview-body {
+    background: #172234;
+}
+
+.farel-preview-sidebar {
+    width: 25%;
+    border-radius: 4px;
+}
+
+.farel-preview-light .farel-preview-sidebar {
+    background: #E9EDF3;
+}
+
+.farel-preview-dark .farel-preview-sidebar {
+    background: #29384D;
+}
+
+.farel-preview-main {
+    display: flex;
+    flex: 1;
+    flex-direction: column;
+    gap: 7px;
+}
+
+.farel-preview-line {
+    width: 55%;
+    height: 8px;
+    border-radius: 5px;
+}
+
+.farel-preview-light .farel-preview-line {
+    background: #CBD5E1;
+}
+
+.farel-preview-dark .farel-preview-line {
+    background: #52647C;
+}
+
+.farel-preview-card {
+    height: 32px;
+    border-radius: 5px;
+}
+
+.farel-preview-card.small {
+    height: 22px;
+}
+
+.farel-preview-light .farel-preview-card {
+    background: #F0F3F7;
+    border: 1px solid #E5EAF3;
+}
+
+.farel-preview-dark .farel-preview-card {
+    background: #29384D;
+    border: 1px solid #36475E;
+}
+
+/* INFORMASI TEMA */
+
+.farel-theme-option-info {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 10px;
+    padding: 14px 3px 3px;
+}
+
+.farel-theme-option-info h3 {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    margin: 0 0 6px;
+    color: #252B32;
+    font-size: 15px;
+}
+
+.farel-theme-option-info p {
+    margin: 0;
+    color: #7A8494;
+    font-size: 12px;
+    line-height: 1.5;
+}
+
+.farel-theme-symbol {
+    font-size: 19px;
+    color: #38A169;
+}
+
+.farel-theme-radio {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 21px;
+    height: 21px;
+    flex-shrink: 0;
+    border: 2px solid #AAB3C0;
+    border-radius: 50%;
+}
+
+.farel-theme-option.active .farel-theme-radio {
+    border-color: #38A169;
+}
+
+.farel-theme-option.active .farel-theme-radio::after {
+    content: "";
+    width: 11px;
+    height: 11px;
+    border-radius: 50%;
+    background: #38A169;
+}
+
+/* CATATAN */
+
+.farel-theme-note {
+    display: flex;
+    align-items: flex-start;
+    gap: 10px;
+    margin-top: 25px;
+    padding: 13px 15px;
+    border-radius: 8px;
+    background: #F0F3F7;
+}
+
+.farel-theme-note > span {
+    color: #718096;
+    font-size: 17px;
+}
+
+.farel-theme-note p {
+    margin: 0;
+    color: #66738C;
+    font-size: 12px;
+    line-height: 1.6;
+}
+
+/* RESPONSIVE */
+
+@media (max-width: 900px) {
+    .farel-theme-content {
+        padding: 20px;
+    }
+
+    .farel-theme-options {
+        gap: 13px;
+    }
+
+    .farel-theme-preview {
+        height: 140px;
+    }
+}
+
+@media (max-width: 600px) {
+    .farel-theme-content {
+        padding: 18px 14px 22px;
+    }
+
+    .farel-theme-heading h2 {
+        font-size: 20px;
+    }
+
+    .farel-theme-heading p {
+        font-size: 13px;
+    }
+
+    .farel-theme-options {
+        grid-template-columns: 1fr;
+        gap: 14px;
+    }
+
+    .farel-theme-preview {
+        height: 155px;
+    }
+}

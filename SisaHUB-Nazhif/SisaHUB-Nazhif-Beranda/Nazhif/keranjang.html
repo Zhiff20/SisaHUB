@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Keranjang | SisaHUB</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+
+        <!-- Logo -->
+        <a class="logo" href="index.html">
+            <img src="../assets/logo.png" alt="Logo SisaHUB">
+            <h1>Sisa<span>HUB</span></h1>
+        </a>
+
+        <!-- Menu halaman -->
+        <nav class="page-nav">
+            <a href="../../../SisaHUB-Nazhif/SisaHUB-Nazhif-Beranda/Nazhif/index.html">Beranda</a>
+            <a href="../../../SisaHUB-Nazhif/SisaHUB-Nazhif-Beranda/Nazhif/marketplace.html">Marketplace</a>
+            <a href="../../../SisaHUB-Seno-Notifikasi/seno/Transaksi.html">Transaksi</a>
+        </nav>
+
+        <!-- Pencarian -->
+        <div class="search-box">
+            <span>⌕</span>
+            <input type="text" placeholder="Cari barang sisa produksi...">
+        </div>
+
+        <!-- Ikon: keranjang, notifikasi, pesan -->
+        <div class="header-icons">
+            <a href="../../../SisaHUB-Nazhif/SisaHUB-Nazhif-Beranda/Nazhif/keranjang.html" aria-label="Keranjang"><img src="../assets/cart.svg" alt="Keranjang"></a>
+            <a href="../../../SisaHUB-Seno-Notifikasi/seno/notifikasi.html" aria-label="Notifikasi"><img src="../assets/bell.svg" alt="Notifikasi"></a>
+            <a href="../../../SisaHUB-Seno-Notifikasi/seno/chat.html" aria-label="Pesan"><img src="../assets/mail.svg" alt="Pesan"></a>
+        </div>
+
+        <!-- Profil user -->
+        <a class="header-user" href="../../../SisaHUB-Farel-Profile perbaikan/Farel/profil.html">
+            <img src="../../../asset/pp.jpg" alt="Foto Profile">
+            <span>User</span>
+        </a>
+
+    </header>
+
+    <main class="cartpage">
+        <section>
+            <h2 class="section-title">Keranjang (0 barang)</h2>
+            <div class="bar">
+                <label><input type="checkbox"> Pilih semua</label>
+                <button type="button">Hapus yang dipilih</button>
+            </div>
+            <div id="cart-items">
+                <div class="cart-empty">
+                    <img src="../assets/cart.svg" alt="Keranjang"></a>
+                    <h3>Keranjang masih kosong</h3>
+                    <p>Yuk, temukan material sisa produksi yang kamu butuhkan.</p>
+                    <a href="marketplace.html" class="btn">Mulai Belanja</a>
+                </div>
+            </div>
+        </section>
+        <aside class="card sum">
+            <h2 class="section-title">Ringkasan belanja</h2>
+            <h4>Alamat penerima <a href="../../../SisaHUB-Farel-Profile perbaikan/Farel/daftar-alamat.html">Ubah</a></h4>
+            <p>Jl. Mawar Fiktif No. 12, RT 01/RW 02, Kel. Sukamaju, Kec. Cimenyan, Kota Bandung, Jawa Barat 40000</p>
+            <h4>Data penerima</h4>
+            <input type="text" aria-label="Nama penerima" value="Budi Santoso">
+            <input type="tel" aria-label="Nomor telepon" value="0812-0000-0000">
+            <h4>Metode pembayaran</h4>
+            <label class="opsi"><input type="radio" name="bayar" value="Saldo SisaHub" checked><span><b>Saldo SisaHub</b><br><small>Saldo tersedia Rp 1.250.000</small></span></label>
+            <label class="opsi"><input type="radio" name="bayar" value="Transfer Bank / Virtual Account"><span><b>Transfer Bank / Virtual Account</b><br><small>BCA, Mandiri, BNI, BRI</small></span></label>
+            <label class="opsi"><input type="radio" name="bayar" value="QRIS"><span><b>QRIS</b><br><small>Scan dengan aplikasi bank atau e-wallet</small></span></label>
+            <label class="opsi"><input type="radio" name="bayar" value="E-Wallet"><span><b>E-Wallet</b><br><small>GoPay, OVO, DANA, ShopeePay</small></span></label>
+            <h4>Voucher</h4>
+            <a href="marketplace.html">Pilih voucher →</a>
+            <div class="summary-items" id="summary-items">
+                <p class="summary-empty">Belum ada produk yang dipilih.</p>
+                <div class="line total"><span>Total (0 barang)</span><span>Rp 0</span></div>
+            </div>
+            <a class="btn orange" id="bayar" href="../../../SisaHUB-Seno-Notifikasi/seno/Transaksi.html">Bayar Sekarang</a>
+        </aside>
+    </main>
+
+    <footer>
+
+        <div>
+            <h3>Sisa<span>HUB</span></h3>
+            <p>Sisa produksi, jadi nilai baru.</p>
+        </div>
+
+        <div>
+            <h4>Tentang SisaHUB</h4>
+            <p><a href="index.html">Marketplace barang sisa produksi.</a></p>
+        </div>
+
+        <div>
+            <h4>Bantuan</h4>
+            <p><a href="../../../SisaHub-CustomerService/index.html">Customer Service</a></p>
+        </div>
+
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,191 @@
+<!DOCTYPE html>
+<html lang="id">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Transaksi | SisaHUB</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body class="seno-body">
+
+    <!-- ===== HEADER ===== -->
+    <header class="seno-header">
+        <a class="seno-logo" href="../../SisaHUB-Nazhif/SisaHUB-Nazhif-Beranda/Nazhif/index.html">
+            <img src="../assets/logo.png" alt="Logo SisaHUB">
+            <h1>Sisa<span>HUB</span></h1>
+        </a>
+
+        <!-- Menu halaman -->
+        <nav class="seno-nav">
+            <a href="../../SisaHUB-Nazhif/SisaHUB-Nazhif-Beranda/Nazhif/index.html">Beranda</a>
+            <a href="../../SisaHUB-Nazhif/SisaHUB-Nazhif-Beranda/Nazhif/marketplace.html">Marketplace</a>
+            <a href="Transaksi.html" class="active">Transaksi</a>
+        </nav>
+
+        <!-- Pencarian -->
+        <div class="seno-search">
+            <span>⌕</span>
+            <input type="text" placeholder="Cari barang sisa produksi...">
+        </div>
+
+        <!-- Ikon header -->
+        <div class="seno-icons">
+            <a href="../../SisaHUB-Nazhif/SisaHUB-Nazhif-Beranda/Nazhif/keranjang.html" aria-label="Keranjang"><img src="../assets/cart.svg" alt="Keranjang"></a>
+            <a href="notifikasi.html" aria-label="Notifikasi"><img src="../assets/bell.svg" alt="Notifikasi"></a>
+            <a href="chat.html" aria-label="Pesan"><img src="../assets/mail.svg" alt="Pesan"></a>
+        </div>
+
+        <!-- Profil -->
+        <a class="seno-user" href="../../SisaHUB-Farel-Profile perbaikan/Farel/profil.html">
+            <img src="../../asset/pp.jpg" alt="Foto seno">
+            <span>User</span>
+        </a>
+    </header>
+
+    <!-- ===== ISI HALAMAN ===== -->
+    <main class="seno-main">
+        <h2 class="seno-title">Transaksi</h2>
+        <p class="seno-subtitle">Pantau status dan riwayat pesananmu.</p>
+
+        <nav class="seno-tabs" aria-label="Status transaksi">
+            <a class="seno-tab seno-tab--on" href="#" data-filter="Semua">Semua</a>
+            <a class="seno-tab" href="#" data-filter="Menunggu pembayaran">Menunggu pembayaran</a>
+            <a class="seno-tab" href="#" data-filter="Diproses">Diproses</a>
+            <a class="seno-tab" href="#" data-filter="Dikirim">Dikirim</a>
+            <a class="seno-tab" href="#" data-filter="Selesai">Selesai</a>
+            <a class="seno-tab" href="#" data-filter="Dibatalkan">Dibatalkan</a>
+        </nav>
+
+        <article class="seno-card seno-order" data-status="Menunggu pembayaran">
+            <div class="seno-order-head">
+                <b>Pabrik Garmen Sejahtera</b>
+                <span>INV/20261115/0041</span>
+                <span>15 Nov 2026</span>
+                <span class="seno-pill seno-pill--wait">Menunggu pembayaran</span>
+            </div>
+            <div class="seno-order-body">
+                <img src="../assets/p1.jpg" alt="Kain perca katun campur">
+                <div>
+                    <h3>Kain perca katun campur</h3>
+                    <p>Kota Bandung, Jawa Barat</p>
+                    <p class="seno-order-qty">10 m x Rp 19.000</p>
+                </div>
+                <div class="seno-order-total">
+                    <small>Total pesanan</small>
+                    <strong>Rp 190.000</strong>
+                </div>
+            </div>
+            <div class="seno-order-foot">
+                    <a class="seno-btn" href="#">Batalkan</a>
+                    <a class="seno-btn seno-btn--fill" href="Transaksi.html">Bayar Sekarang</a>
+            </div>
+        </article>
+
+        <article class="seno-card seno-order" data-status="Dikirim">
+            <div class="seno-order-head">
+                <b>PT Logam Prima</b>
+                <span>INV/20261115/0038</span>
+                <span>15 Nov 2026</span>
+                <span class="seno-pill seno-pill--ship">Dikirim</span>
+            </div>
+            <div class="seno-order-body">
+                <img src="../assets/p3.jpg" alt="Potongan plat besi lembaran">
+                <div>
+                    <h3>Potongan plat besi lembaran</h3>
+                    <p>Kota Bekasi, Jawa Barat</p>
+                    <p class="seno-order-qty">50 kg x Rp 8.000</p>
+                </div>
+                <div class="seno-order-total">
+                    <small>Total pesanan</small>
+                    <strong>Rp 400.000</strong>
+                </div>
+            </div>
+            <div class="seno-order-foot">
+                    <a class="seno-btn" href="chat.html">Chat Penjual</a>
+                    <a class="seno-btn seno-btn--fill" href="Transaksi.html">Lacak Pesanan</a>
+            </div>
+        </article>
+
+        <article class="seno-card seno-order" data-status="Diproses">
+            <div class="seno-order-head">
+                <b>CV Kayu Jati Mebel</b>
+                <span>INV/20261113/0027</span>
+                <span>13 Nov 2026</span>
+                <span class="seno-pill seno-pill--proc">Diproses</span>
+            </div>
+            <div class="seno-order-body">
+                <img src="../assets/p2.jpg" alt="Potongan kayu jati sisa mebel">
+                <div>
+                    <h3>Potongan kayu jati sisa mebel</h3>
+                    <p>Kab. Bandung, Jawa Barat</p>
+                    <p class="seno-order-qty">5 karung x Rp 10.000</p>
+                </div>
+                <div class="seno-order-total">
+                    <small>Total pesanan</small>
+                    <strong>Rp 50.000</strong>
+                </div>
+            </div>
+            <div class="seno-order-foot">
+                    <a class="seno-btn" href="chat.html">Chat Penjual</a>
+                    <a class="seno-btn seno-btn--fill" href="Transaksi.html">Lihat Detail</a>
+            </div>
+        </article>
+
+        <article class="seno-card seno-order" data-status="Selesai">
+            <div class="seno-order-head">
+                <b>UD Plastik Karawang</b>
+                <span>INV/20261110/0019</span>
+                <span>10 Nov 2026</span>
+                <span class="seno-pill seno-pill--done">Selesai</span>
+            </div>
+            <div class="seno-order-body">
+                <img src="../assets/p4.jpg" alt="Plastik roll sisa produksi">
+                <div>
+                    <h3>Plastik roll sisa produksi</h3>
+                    <p>Kab. Karawang, Jawa Barat</p>
+                    <p class="seno-order-qty">2 roll x Rp 50.000</p>
+                </div>
+                <div class="seno-order-total">
+                    <small>Total pesanan</small>
+                    <strong>Rp 100.000</strong>
+                </div>
+            </div>
+            <div class="seno-order-foot">
+                    <a class="seno-btn" href="Transaksi.html">Lihat Detail</a>
+                    <a class="seno-btn seno-btn--fill" href="#">Beli Lagi</a>
+            </div>
+        </article>
+        <p class="seno-empty" hidden>Transaksi tidak ditemukan.</p>
+    </main>
+
+    <!-- Dialog detail barang -->
+    <div class="seno-detail-overlay" id="senoDetailOverlay" aria-hidden="true">
+        <section class="seno-detail-modal" role="dialog" aria-modal="true" aria-labelledby="senoDetailTitle">
+            <button class="seno-detail-close" type="button" aria-label="Tutup detail">&times;</button>
+            <div class="seno-detail-content" id="senoDetailContent"></div>
+        </section>
+    </div>
+
+    <!-- ===== FOOTER ===== -->
+    <footer class="seno-footer">
+        <div>
+            <h3>Sisa<span>HUB</span></h3>
+            <p>Sisa produksi, jadi nilai baru.</p>
+        </div>
+
+        <div>
+            <h4>Tentang SisaHUB</h4>
+            <p><a href="../../SisaHUB-Nazhif/SisaHUB-Nazhif-Beranda/Nazhif/index.html">Marketplace barang sisa produksi.</a></p>
+        </div>
+
+        <div>
+            <h4>Bantuan</h4>
+            <p><a href="../../SisaHub-CustomerService/index.html">Customer Service</a></p>
+        </div>
+    </footer>
+
+    <script src="transaksi.js"></script>
+</body>
+</html>
