@@ -1,0 +1,1035 @@
+
+/* =========================================
+   SISAHUB SELLER CENTER
+   HALAMAN DALAM PENGIRIMAN
+========================================= */
+
+/* MAIN CONTENT */
+.farel-shipping-page {
+    padding: 30px 35px 45px;
+    min-height: 100vh;
+    color: #26352d;
+}
+
+/* BREADCRUMB */
+.farel-shipping-breadcrumb {
+    display: flex;
+    align-items: center;
+    gap: 9px;
+    margin-bottom: 25px;
+    color: #89958e;
+    font-size: 13px;
+}
+
+.farel-shipping-breadcrumb a {
+    color: #718078;
+    text-decoration: none;
+    transition: color .2s ease;
+}
+
+.farel-shipping-breadcrumb a:hover {
+    color: #17286b;
+}
+
+.farel-shipping-breadcrumb strong {
+    color: #17256b;
+    font-weight: 600;
+}
+
+/* HEADING */
+.farel-shipping-heading {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin-bottom: 25px;
+}
+
+.farel-shipping-heading h2 {
+    margin: 0 0 8px;
+    color: #202338;
+    font-size: 26px;
+    font-weight: 700;
+}
+
+.farel-shipping-heading p {
+    margin: 0;
+    color: #7b8981;
+    font-size: 14px;
+    line-height: 1.6;
+}
+
+/* =========================================
+   STATISTIK
+========================================= */
+
+.farel-shipping-stats {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 18px;
+    width: 100%;
+    margin-bottom: 25px;
+}
+
+.farel-shipping-stat {
+    box-sizing: border-box;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 12px;
+    min-width: 0;
+    min-height: 115px;
+    padding: 22px;
+    border: 1px solid #e8eee9;
+    border-radius: 15px;
+    background: #ffffff;
+    box-shadow: 0 3px 12px rgba(23, 107, 69, .04);
+    transition: transform .2s ease, box-shadow .2s ease;
+}
+
+.farel-shipping-stat:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 7px 18px rgba(23, 107, 69, .09);
+}
+
+.farel-shipping-stat span {
+    display: block;
+    margin-bottom: 10px;
+    color: #7c8982;
+    font-size: 13px;
+}
+
+.farel-shipping-stat h3 {
+    margin: 0;
+    color: #172b6b;
+    font-size: 27px;
+    font-weight: 700;
+}
+
+.farel-shipping-stat-icon {
+    display: flex;
+    flex-shrink: 0;
+    align-items: center;
+    justify-content: center;
+    width: 47px;
+    height: 47px;
+    border-radius: 13px;
+    background: #e2f3e9;
+    color: #172c6b;
+    font-size: 23px;
+}
+
+/* =========================================
+   DAFTAR PENGIRIMAN
+========================================= */
+
+.farel-shipping-card {
+    padding: 23px;
+    border: 1px solid #e8eee9;
+    border-radius: 16px;
+    background: #ffffff;
+    box-shadow: 0 3px 12px rgba(23, 107, 69, .04);
+}
+
+.farel-shipping-card-heading {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin-bottom: 20px;
+}
+
+.farel-shipping-card-heading h3 {
+    margin: 0 0 6px;
+    color: #26392e;
+    font-size: 18px;
+}
+
+.farel-shipping-card-heading p {
+    margin: 0;
+    color: #89958e;
+    font-size: 13px;
+}
+
+/* =========================================
+   TABS
+========================================= */
+
+.farel-shipping-tabs {
+    display: flex;
+    align-items: center;
+    gap: 25px;
+    margin-bottom: 20px;
+    overflow-x: auto;
+    border-bottom: 1px solid #e9eeea;
+}
+
+.farel-shipping-tabs button {
+    position: relative;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    padding: 12px 2px;
+    border: none;
+    background: transparent;
+    color: #7c8982;
+    font-family: inherit;
+    font-size: 13px;
+    font-weight: 500;
+    white-space: nowrap;
+    cursor: pointer;
+    transition: color .2s ease;
+}
+
+.farel-shipping-tabs button:hover {
+    color: #176b45;
+}
+
+.farel-shipping-tabs button.active {
+    color: #17226b;
+    font-weight: 700;
+}
+
+.farel-shipping-tabs button.active::after {
+    position: absolute;
+    right: 0;
+    bottom: -1px;
+    left: 0;
+    height: 3px;
+    border-radius: 5px 5px 0 0;
+    background: #173d6b;
+    content: "";
+}
+
+.farel-shipping-tabs button span {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    min-width: 21px;
+    height: 21px;
+    padding: 0 6px;
+    border-radius: 20px;
+    background: #eef3ef;
+    color: #68786e;
+    font-size: 11px;
+}
+
+/* =========================================
+   TOOLBAR
+========================================= */
+
+.farel-shipping-toolbar {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 15px;
+    margin-bottom: 20px;
+}
+
+.farel-shipping-search {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    width: 380px;
+    max-width: 100%;
+    height: 42px;
+    padding: 0 13px;
+    border: 1px solid #dfe8e1;
+    border-radius: 9px;
+    background: #ffffff;
+    transition: border-color .2s ease, box-shadow .2s ease;
+}
+
+.farel-shipping-search:focus-within {
+    border-color: #384fa1;
+    box-shadow: 0 0 0 3px rgba(56, 161, 105, .10);
+}
+
+.farel-shipping-search span {
+    color: #829087;
+    font-size: 21px;
+}
+
+.farel-shipping-search input {
+    width: 100%;
+    border: none;
+    outline: none;
+    background: transparent;
+    color: #26352d;
+    font-family: inherit;
+    font-size: 13px;
+}
+
+.farel-shipping-search input::placeholder {
+    color: #a1aaa4;
+}
+
+.farel-shipping-toolbar select {
+    min-width: 185px;
+    height: 42px;
+    padding: 0 12px;
+    border: 1px solid #dfe8e1;
+    border-radius: 9px;
+    outline: none;
+    background: #ffffff;
+    color: #526157;
+    font-family: inherit;
+    font-size: 13px;
+    cursor: pointer;
+}
+
+.farel-shipping-toolbar select:focus {
+    border-color: #3846a1;
+}
+
+/* =========================================
+   TABEL PENGIRIMAN
+========================================= */
+
+.farel-shipping-table-wrapper {
+    width: 100%;
+    overflow-x: auto;
+}
+
+.farel-shipping-table {
+    width: 100%;
+    min-width: 1000px;
+    border-collapse: collapse;
+    text-align: left;
+}
+
+.farel-shipping-table thead {
+    background: #f3f7f4;
+}
+
+.farel-shipping-table th {
+    padding: 15px 13px;
+    color: #65746a;
+    font-size: 12px;
+    font-weight: 700;
+    white-space: nowrap;
+}
+
+.farel-shipping-table td {
+    padding: 17px 13px;
+    border-bottom: 1px solid #edf1ee;
+    color: #526157;
+    font-size: 13px;
+    vertical-align: middle;
+}
+
+.farel-shipping-table tbody tr {
+    transition: background .2s ease;
+}
+
+.farel-shipping-table tbody tr:hover {
+    background: #f8fbf9;
+}
+
+.farel-shipping-table tbody tr:last-child td {
+    border-bottom: none;
+}
+
+/* NOMOR PESANAN */
+.farel-shipping-order-id {
+    display: block;
+    margin-bottom: 5px;
+    color: #17256b;
+    font-weight: 700;
+}
+
+.farel-shipping-buyer {
+    display: block;
+    color: #87938b;
+    font-size: 11px;
+}
+
+/* PRODUK */
+.farel-shipping-product {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    min-width: 160px;
+}
+
+.farel-shipping-product img {
+    width: 43px;
+    height: 43px;
+    flex-shrink: 0;
+    border: 1px solid #edf0ed;
+    border-radius: 8px;
+    object-fit: cover;
+    background: #f3f5f4;
+}
+
+.farel-shipping-product-info strong {
+    display: block;
+    max-width: 150px;
+    overflow: hidden;
+    color: #34483a;
+    font-size: 12px;
+    text-overflow: ellipsis;
+    white-space: nowrap;
+}
+
+.farel-shipping-product-info small {
+    display: block;
+    margin-top: 5px;
+    color: #929d95;
+    font-size: 11px;
+}
+
+/* KURIR DAN RESI */
+.farel-shipping-courier {
+    display: block;
+    color: #34483a;
+    font-size: 12px;
+    font-weight: 600;
+}
+
+.farel-shipping-tracking {
+    display: inline-block;
+    color: #17326b;
+    font-size: 12px;
+    font-weight: 600;
+    text-decoration: none;
+}
+
+.farel-shipping-tracking:hover {
+    text-decoration: underline;
+}
+
+/* TANGGAL */
+.farel-shipping-date {
+    color: #78867d;
+    white-space: nowrap;
+}
+
+/* STATUS */
+.farel-shipping-status {
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    padding: 7px 10px;
+    border-radius: 20px;
+    font-size: 11px;
+    font-weight: 600;
+    white-space: nowrap;
+}
+
+.farel-shipping-status.transit {
+    background: #e5f0ff;
+    color: #3476c5;
+}
+
+.farel-shipping-status.received {
+    background: #fff4df;
+    color: #c18420;
+}
+
+.farel-shipping-status::before {
+    width: 6px;
+    height: 6px;
+    border-radius: 50%;
+    background: currentColor;
+    content: "";
+}
+
+/* AKSI */
+.farel-shipping-detail-button {
+    padding: 8px 12px;
+    border: 1px solid #dce8df;
+    border-radius: 7px;
+    background: #ffffff;
+    color: #171e6b;
+    font-family: inherit;
+    font-size: 11px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: all .2s ease;
+}
+
+.farel-shipping-detail-button:hover {
+    border-color: #172f6b;
+    background: #e2f3e9;
+}
+
+/* =========================================
+   EMPTY STATE
+========================================= */
+
+.farel-shipping-empty {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    padding: 55px 20px;
+    text-align: center;
+}
+
+.farel-shipping-empty[hidden] {
+    display: none;
+}
+
+.farel-shipping-empty-icon {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 75px;
+    height: 75px;
+    margin-bottom: 17px;
+    border-radius: 50%;
+    background: #eaf5ee;
+    color: #3850a1;
+    font-size: 35px;
+}
+
+.farel-shipping-empty-icon svg {
+    display: block;
+    width: 32px;
+    height: 32px;
+}
+
+.farel-shipping-empty h3 {
+    margin: 0 0 8px;
+    color: #34483a;
+    font-size: 17px;
+}
+
+.farel-shipping-empty p {
+    max-width: 360px;
+    margin: 0;
+    color: #89958e;
+    font-size: 13px;
+    line-height: 1.6;
+}
+
+/* =========================================
+   MODAL DETAIL
+========================================= */
+
+.farel-shipping-modal {
+    position: fixed;
+    z-index: 9999;
+    inset: 0;
+    display: none;
+    align-items: center;
+    justify-content: center;
+    padding: 20px;
+    background: rgba(15, 30, 21, .55);
+    backdrop-filter: blur(5px);
+}
+
+.farel-shipping-modal.show {
+    display: flex;
+}
+
+.farel-shipping-modal-content {
+    width: 100%;
+    max-width: 620px;
+    max-height: 88vh;
+    overflow-y: auto;
+    padding: 25px;
+    border: 1px solid rgba(255, 255, 255, .7);
+    border-radius: 17px;
+    background: #ffffff;
+    box-shadow: 0 15px 50px rgba(0, 0, 0, .18);
+    animation: farelShippingModalIn .2s ease;
+}
+
+@keyframes farelShippingModalIn {
+    from {
+        opacity: 0;
+        transform: translateY(12px) scale(.98);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0) scale(1);
+    }
+}
+
+.farel-shipping-modal-heading {
+    display: flex;
+    align-items: flex-start;
+    justify-content: space-between;
+    gap: 15px;
+    padding-bottom: 18px;
+    border-bottom: 1px solid #edf1ee;
+}
+
+.farel-shipping-modal-heading h3 {
+    margin: 0 0 6px;
+    color: #26392e;
+    font-size: 19px;
+}
+
+.farel-shipping-modal-heading p {
+    margin: 0;
+    color: #89958e;
+    font-size: 12px;
+}
+
+.farel-shipping-modal-heading button {
+    width: 32px;
+    height: 32px;
+    border: none;
+    border-radius: 8px;
+    background: #f0f4f1;
+    color: #647168;
+    font-size: 23px;
+    cursor: pointer;
+}
+
+.farel-shipping-modal-heading button:hover {
+    background: #e2f3e9;
+    color: #17286b;
+}
+
+.farel-shipping-modal-actions {
+    display: flex;
+    justify-content: flex-end;
+    gap: 10px;
+    margin-top: 22px;
+    padding-top: 18px;
+    border-top: 1px solid #edf1ee;
+}
+
+.farel-shipping-modal-actions button {
+    min-height: 39px;
+    padding: 0 16px;
+    border: 1px solid #dce8df;
+    border-radius: 8px;
+    background: #ffffff;
+    color: #526157;
+    font-family: inherit;
+    font-size: 12px;
+    font-weight: 600;
+    cursor: pointer;
+}
+
+/* =========================================
+   DARK MODE
+========================================= */
+
+html[data-theme="dark"] .farel-shipping-page {
+    color: #e5eae6;
+}
+
+html[data-theme="dark"] .farel-shipping-breadcrumb {
+    color: #858f89;
+}
+
+html[data-theme="dark"] .farel-shipping-breadcrumb a {
+    color: #a1ada5;
+}
+
+html[data-theme="dark"] .farel-shipping-breadcrumb strong,
+html[data-theme="dark"] .farel-shipping-breadcrumb a:hover {
+    color: #69c995;
+}
+
+html[data-theme="dark"] .farel-shipping-heading h2 {
+    color: #f0f3f0;
+}
+
+html[data-theme="dark"] .farel-shipping-heading p {
+    color: #929e95;
+}
+
+html[data-theme="dark"] .farel-shipping-stat,
+html[data-theme="dark"] .farel-shipping-card {
+    border-color: #292d2a;
+    background: #111111;
+    box-shadow: 0 3px 12px rgba(0, 0, 0, .2);
+}
+
+html[data-theme="dark"] .farel-shipping-stat span {
+    color: #9aa49d;
+}
+
+html[data-theme="dark"] .farel-shipping-stat h3 {
+    color: #69c995;
+}
+
+html[data-theme="dark"] .farel-shipping-stat-icon {
+    background: #173b29;
+    color: #69c995;
+}
+
+html[data-theme="dark"] .farel-shipping-card-heading h3 {
+    color: #edf1ee;
+}
+
+html[data-theme="dark"] .farel-shipping-card-heading p {
+    color: #929e95;
+}
+
+html[data-theme="dark"] .farel-shipping-tabs {
+    border-bottom-color: #292d2a;
+}
+
+html[data-theme="dark"] .farel-shipping-tabs button {
+    color: #929e95;
+}
+
+html[data-theme="dark"] .farel-shipping-tabs button.active,
+html[data-theme="dark"] .farel-shipping-tabs button:hover {
+    color: #6987c9;
+}
+
+html[data-theme="dark"] .farel-shipping-tabs button.active::after {
+    background: #385ba1;
+}
+
+html[data-theme="dark"] .farel-shipping-tabs button span {
+    background: #242a26;
+    color: #b0bbb3;
+}
+
+html[data-theme="dark"] .farel-shipping-search,
+html[data-theme="dark"] .farel-shipping-toolbar select {
+    border-color: #343a35;
+    background: #080808;
+    color: #eeeeee;
+}
+
+html[data-theme="dark"] .farel-shipping-search input {
+    color: #ffffff;
+}
+
+html[data-theme="dark"] .farel-shipping-search input::placeholder {
+    color: #777f79;
+}
+
+html[data-theme="dark"] .farel-shipping-table thead {
+    background: #1b211d;
+}
+
+html[data-theme="dark"] .farel-shipping-table th {
+    color: #aeb9b1;
+}
+
+html[data-theme="dark"] .farel-shipping-table td {
+    border-bottom-color: #292d2a;
+    color: #c0c9c2;
+}
+
+html[data-theme="dark"] .farel-shipping-table tbody tr:hover {
+    background: #191f1b;
+}
+
+html[data-theme="dark"] .farel-shipping-order-id,
+html[data-theme="dark"] .farel-shipping-tracking {
+    color: #697fc9;
+}
+
+html[data-theme="dark"] .farel-shipping-buyer,
+html[data-theme="dark"] .farel-shipping-product-info small,
+html[data-theme="dark"] .farel-shipping-date {
+    color: #929e95;
+}
+
+html[data-theme="dark"] .farel-shipping-product-info strong,
+html[data-theme="dark"] .farel-shipping-courier {
+    color: #e5eae6;
+}
+
+html[data-theme="dark"] .farel-shipping-product img {
+    border-color: #343a35;
+    background: #202520;
+}
+
+html[data-theme="dark"] .farel-shipping-detail-button {
+    border-color: #3a5141;
+    background: #171f19;
+    color: #698bc9;
+}
+
+html[data-theme="dark"] .farel-shipping-detail-button:hover {
+    background: #213c2b;
+}
+
+html[data-theme="dark"] .farel-shipping-empty-icon {
+    background: #173b29;
+    color: #3842b0;
+}
+
+html[data-theme="dark"] .farel-shipping-empty h3 {
+    color: #e5eae6;
+}
+
+html[data-theme="dark"] .farel-shipping-empty p {
+    color: #929e95;
+}
+
+html[data-theme="dark"] .farel-shipping-modal-content {
+    border-color: #343a35;
+    background: #111111;
+    color: #eeeeee;
+}
+
+html[data-theme="dark"] .farel-shipping-modal-heading {
+    border-bottom-color: #292d2a;
+}
+
+html[data-theme="dark"] .farel-shipping-modal-heading h3 {
+    color: #f0f3f0;
+}
+
+html[data-theme="dark"] .farel-shipping-modal-heading p {
+    color: #929e95;
+}
+
+html[data-theme="dark"] .farel-shipping-modal-heading button {
+    background: #242a26;
+    color: #d0d8d1;
+}
+
+html[data-theme="dark"] .farel-shipping-modal-actions {
+    border-top-color: #292d2a;
+}
+
+html[data-theme="dark"] .farel-shipping-modal-actions button {
+    border-color: #343a35;
+    background: #1b211d;
+    color: #d0d8d1;
+}
+
+/* =========================================
+   RESPONSIVE TABLET
+========================================= */
+
+@media (max-width: 1000px) {
+
+    .farel-shipping-page {
+        padding: 25px 22px 40px;
+    }
+
+    .farel-shipping-stats {
+        gap: 12px;
+    }
+
+    .farel-shipping-stat {
+        padding: 17px;
+    }
+
+    .farel-shipping-stat span {
+        font-size: 12px;
+    }
+
+    .farel-shipping-stat h3 {
+        font-size: 24px;
+    }
+
+}
+
+/* =========================================
+   RESPONSIVE MOBILE
+========================================= */
+
+@media (max-width: 700px) {
+
+    .farel-shipping-page {
+        padding: 20px 14px 35px;
+    }
+
+    .farel-shipping-breadcrumb {
+        margin-bottom: 20px;
+        font-size: 11px;
+    }
+
+    .farel-shipping-heading h2 {
+        font-size: 22px;
+    }
+
+    .farel-shipping-heading p {
+        font-size: 12px;
+    }
+
+    .farel-shipping-stats {
+        grid-template-columns: 1fr;
+        gap: 10px;
+    }
+
+    .farel-shipping-stat {
+        min-height: 88px;
+        padding: 16px;
+    }
+
+    .farel-shipping-stat h3 {
+        font-size: 23px;
+    }
+
+    .farel-shipping-stat-icon {
+        width: 41px;
+        height: 41px;
+        font-size: 20px;
+    }
+
+    .farel-shipping-card {
+        padding: 16px 12px;
+        border-radius: 12px;
+    }
+
+    .farel-shipping-card-heading h3 {
+        font-size: 16px;
+    }
+
+    .farel-shipping-card-heading p {
+        font-size: 11px;
+    }
+
+    .farel-shipping-tabs {
+        gap: 18px;
+    }
+
+    .farel-shipping-tabs button {
+        font-size: 11px;
+    }
+
+    .farel-shipping-toolbar {
+        flex-direction: column;
+        align-items: stretch;
+    }
+
+    .farel-shipping-search,
+    .farel-shipping-toolbar select {
+        width: 100%;
+        box-sizing: border-box;
+    }
+
+    .farel-shipping-table {
+        min-width: 1000px;
+    }
+
+    .farel-shipping-modal-content {
+        padding: 18px;
+    }
+
+}
+
+/* SMALL MOBILE */
+@media (max-width: 400px) {
+
+    .farel-shipping-page {
+        padding-right: 10px;
+        padding-left: 10px;
+    }
+
+    .farel-shipping-card {
+        padding: 13px 9px;
+    }
+
+    .farel-shipping-heading h2 {
+        font-size: 20px;
+    }
+
+}
+.farel-shipping-stat-icon svg {
+    display: block;
+    width: 24px;
+    height: 24px;
+}
+
+/* FIX POSISI EMPTY STATE */
+.farel-shipping-empty {
+    display: flex !important;
+    flex-direction: column !important;
+    align-items: center !important;
+    justify-content: center !important;
+
+    width: 100% !important;
+    min-height: 280px !important;
+    margin: 0 auto !important;
+    padding: 45px 20px !important;
+
+    box-sizing: border-box !important;
+    text-align: center !important;
+}
+
+.farel-shipping-empty-icon {
+    display: flex !important;
+    align-items: center !important;
+    justify-content: center !important;
+
+    margin: 0 auto 18px !important;
+}
+
+.farel-shipping-empty h3,
+.farel-shipping-empty p {
+    width: 100% !important;
+    margin-left: auto !important;
+    margin-right: auto !important;
+    text-align: center !important;
+}
+
+.farel-shipping-empty p {
+    max-width: 400px !important;
+}
+
+.farel-shipping-empty[hidden] {
+    display: none !important;
+}
+
+/* MEMUSATKAN TEKS EMPTY STATE */
+#emptyShippingState h3 {
+    display: block !important;
+    width: 100% !important;
+    margin: 0 0 10px !important;
+    text-align: center !important;
+    align-self: center !important;
+}
+
+#emptyShippingState p {
+    display: block !important;
+    width: 100% !important;
+    max-width: 400px !important;
+    margin: 0 auto !important;
+    text-align: center !important;
+    align-self: center !important;
+}
+
+#emptyShippingState {
+    text-align: center !important;
+}
+
+/* EMPTY STATE - POSISI TENGAH */
+.farel-shipping-empty-state {
+    width: 100%;
+    min-height: 280px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    padding: 35px 20px;
+    box-sizing: border-box;
+}
+
+.farel-shipping-empty-state .farel-shipping-empty-icon {
+    width: 84px;
+    height: 84px;
+    border-radius: 50%;
+    background: #EAF5EF;
+    color: #383da1;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin: 0 auto 18px;
+    flex-shrink: 0;
+}
+
+.farel-shipping-empty-state h3 {
+    width: 100%;
+    margin: 0 0 12px;
+    text-align: center;
+    font-size: 20px;
+}
+
+.farel-shipping-empty-state p {
+    width: 100%;
+    margin: 0;
+    text-align: center;
+    color: #929292;
+    font-size: 15px;
+    line-height: 1.6;
+}

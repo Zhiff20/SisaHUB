@@ -1,0 +1,750 @@
+/* =====================================================
+   SisaHUB - Halaman Notifikasi (Seno)
+   Semua class pakai awalan "seno-" supaya tidak bentrok
+   dengan CSS punya anggota tim lain.
+===================================================== */
+
+
+/* =====================================
+   1. DASAR HALAMAN
+===================================== */
+:where(.seno-body),
+:where(.seno-body) * { box-sizing: border-box; }
+
+:where(.seno-body) img { max-width: 100%; }
+
+.seno-body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    color: #333333;
+    background-color: #FFFFFF;
+}
+
+
+/* =====================================
+   2. HEADER
+===================================== */
+.seno-header {
+    display: flex;
+    align-items: center;
+    gap: 22px;
+    padding: 12px 5%;
+    background-color: #FFFFFF;
+    border-bottom: 1px solid #E5EAF3;
+}
+
+/* Logo */
+.seno-logo {
+    display: flex;
+    align-items: center;
+    gap: 9px;
+    flex-shrink: 0;
+    color: inherit;
+    text-decoration: none;
+}
+.seno-logo img {
+    width: 42px;
+    height: 42px;
+    object-fit: contain;
+    border-radius: 8px;
+}
+.seno-logo h1 {
+    margin: 0;
+    color: #061A63;
+    font-size: 23px;
+}
+.seno-logo span { color: #F29E00; }
+
+/* Menu halaman */
+.seno-nav {
+    display: flex;
+    align-items: center;
+    gap: 18px;
+    flex-shrink: 0;
+}
+.seno-nav a {
+    color: #333333;
+    text-decoration: none;
+    white-space: nowrap;
+    font-size: 14px;
+}
+.seno-nav a:hover,
+.seno-nav a.active {
+    color: #0E44C4;
+    font-weight: bold;
+}
+
+/* Kolom pencarian */
+.seno-search {
+    display: flex;
+    align-items: center;
+    flex: 1;
+    gap: 10px;
+    min-width: 120px;
+    padding: 0 12px;
+    border: 1px solid #CBD5E1;
+    border-radius: 8px;
+}
+.seno-search span {
+    color: #7A879B;
+    font-size: 24px;
+}
+.seno-search input {
+    width: 100%;
+    padding: 12px 0;
+    border: none;
+    outline: none;
+    font-size: 14px;
+}
+
+/* Ikon header (keranjang, notifikasi, pesan) */
+.seno-icons {
+    display: flex;
+    align-items: center;
+    gap: 18px;
+    flex-shrink: 0;
+}
+.seno-icons a {
+    display: flex;
+    align-items: center;
+    color: #333333;
+    font-size: 21px;
+    text-decoration: none;
+}
+.seno-icons img {
+    display: block;
+    width: 1em;   /* ukuran ikon mengikuti font-size link */
+    height: 1em;
+}
+
+/* Profil di header */
+.seno-user {
+    display: flex;
+    align-items: center;
+    gap: 9px;
+    padding-left: 15px;
+    border-left: 1px solid #E5EAF3;
+    color: inherit;
+    font-size: 13px;
+    font-weight: bold;
+    text-decoration: none;
+    white-space: nowrap;
+}
+.seno-user > img {
+    display: block;
+    width: 34px;
+    height: 34px;
+    min-width: 34px;
+    max-width: 34px;
+    flex: 0 0 34px;
+    object-fit: cover;
+    object-position: center;
+    border-radius: 50%;
+    overflow: hidden;
+}
+
+
+/* =====================================
+   3. ISI HALAMAN
+===================================== */
+.seno-main {
+    max-width: 1200px;
+    min-height: 590px;
+    margin: 30px auto 45px;
+    padding: 0 20px;
+}
+
+.seno-title {
+    margin: 0 0 6px;
+    color: #061A63;
+    font-size: 22px;
+}
+.seno-subtitle {
+    margin: 0 0 22px;
+    color: #66738C;
+    font-size: 13px;
+}
+
+/* Kartu notifikasi */
+.seno-notif {
+    display: flex;
+    gap: 14px;
+    padding: 16px;
+    margin-bottom: 12px;
+    border: 1px solid #E5EAF3;
+    border-radius: 12px;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.08);
+    background-color: #FFFFFF;
+    overflow: hidden;
+}
+.seno-notif--unread { border-left: 4px solid #0E44C4; }
+
+.seno-notif-icon {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 38px;
+    height: 38px;
+    flex: 0 0 38px;
+    border-radius: 50%;
+    background-color: #E8F0FE;
+    font-size: 17px;
+}
+
+.seno-notif h3 {
+    margin: 0 0 4px;
+    color: #061A63;
+    font-size: 14px;
+}
+.seno-notif p {
+    margin: 0 0 4px;
+    color: #66738C;
+    font-size: 13px;
+    line-height: 1.5;
+}
+.seno-notif small {
+    color: #8A96AA;
+    font-size: 11px;
+}
+
+
+/* =====================================
+   4. FOOTER
+===================================== */
+.seno-footer {
+    display: flex;
+    justify-content: space-around;
+    gap: 25px;
+    padding: 30px 5%;
+    border-top: 1px solid #2962cd9e;
+    color: #061A63;
+}
+.seno-footer h3 { margin: 0 0 8px; }
+.seno-footer h4 { margin: 0 0 8px; font-size: 14px; }
+.seno-footer p  { color: #66738C; font-size: 12px; }
+.seno-footer span { color: #F29E00; }
+.seno-footer a {
+    color: inherit;
+    text-decoration: none;
+}
+.seno-footer a:hover { color: #0E44C4; }
+
+
+/* =====================================
+   5. RESPONSIVE
+===================================== */
+
+/* Laptop kecil: menu pindah ke baris sendiri */
+@media (max-width: 1100px) {
+    .seno-header { flex-wrap: wrap; }
+    .seno-nav {
+        order: 4;
+        flex-basis: 100%;
+        overflow-x: auto;
+    }
+    .seno-search { order: 5; flex-basis: 100%; }
+    .seno-icons { margin-left: auto; }
+}
+
+/* Tablet */
+@media (max-width: 900px) {
+    .seno-header { flex-wrap: wrap; }
+    .seno-search { order: 5; flex-basis: 100%; }
+    .seno-icons { margin-left: auto; }
+}
+
+/* HP */
+@media (max-width: 600px) {
+    .seno-header {
+        display: flex;
+        flex-wrap: wrap;
+        align-items: center;
+        gap: 10px;
+        padding: 12px 4%;
+    }
+    .seno-logo { order: 1; flex-shrink: 0; }
+    .seno-icons {
+        order: 3;
+        display: flex;
+        align-items: center;
+        justify-content: flex-end;
+        gap: 10px;
+        margin-left: 0;
+        flex-shrink: 0;
+    }
+    .seno-icons a { font-size: 18px; }
+    .seno-user {
+        order: 4;
+        margin-left: auto;
+        padding-left: 8px;
+        border-left: none;
+        flex-shrink: 0;
+    }
+    .seno-nav { order: 5; gap: 14px; }
+    .seno-search {
+        order: 6;
+        flex: 1 0 100%;
+        width: 100%;
+        min-width: 0;
+    }
+    .seno-logo img { width: 35px; height: 35px; }
+    .seno-logo h1 { font-size: 19px; }
+
+    .seno-main { padding: 0 12px; margin-top: 20px; }
+
+    .seno-footer { flex-direction: column; gap: 18px; }
+}
+
+/* HP layar kecil */
+@media (max-width: 375px) {
+    .seno-logo h1 { font-size: 16px; }
+    .seno-nav a { font-size: 12px; }
+    .seno-icons { gap: 8px; }
+    .seno-icons a { font-size: 17px; }
+    .seno-user span { display: none; }
+}
+
+
+/* =====================================================
+   HALAMAN CHAT & TRANSAKSI
+   (ditambahkan di bawah supaya semua halaman pakai
+   1 file CSS ini. Header, footer, font, dan warna
+   sama persis dengan halaman Notifikasi.)
+===================================================== */
+
+/* Kartu umum (gaya sama dengan .seno-notif) */
+.seno-card {
+    background-color: #FFFFFF;
+    border: 1px solid #E5EAF3;
+    border-radius: 12px;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.08);
+    overflow: hidden;
+}
+
+/* Avatar bulat (inisial) */
+.seno-avatar {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 38px;
+    height: 38px;
+    flex: 0 0 38px;
+    border-radius: 50%;
+    background-color: #0E44C4;
+    color: #FFFFFF;
+    font-size: 13px;
+    font-weight: bold;
+}
+.seno-avatar--y { background-color: #F29E00; color: #061A63; }
+.seno-avatar--d { background-color: #061A63; }
+.seno-avatar--s { background-color: #4C8DF6; }
+
+
+/* =====================================
+   6. CHAT
+===================================== */
+.seno-chat {
+    display: flex;
+    height: 585px;
+}
+
+/* --- daftar chat (kiri) --- */
+.seno-chat-list {
+    display: flex;
+    flex-direction: column;
+    width: 300px;
+    flex: none;
+    overflow-y: auto;
+    border-right: 1px solid #E5EAF3;
+}
+
+.seno-chat-search {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    flex: none;
+    margin: 14px;
+    padding: 0 12px;
+    border: 1px solid #CBD5E1;
+    border-radius: 8px;
+}
+.seno-chat-search span { color: #7A879B; font-size: 20px; }
+.seno-chat-search input {
+    width: 100%;
+    padding: 10px 0;
+    border: none;
+    outline: none;
+    background: transparent;
+    font-size: 13px;
+}
+
+.seno-chat-item {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    padding: 12px 14px;
+    color: inherit;
+    text-decoration: none;
+}
+.seno-chat-item:hover { background-color: #F5F8FE; }
+.seno-chat-item--on {
+    background-color: #E8F0FE;
+    box-shadow: inset 4px 0 0 #0E44C4;
+}
+
+.seno-chat-mid { flex: 1; min-width: 0; }
+.seno-chat-name,
+.seno-chat-last {
+    display: block;
+    overflow: hidden;
+    white-space: nowrap;
+    text-overflow: ellipsis;
+}
+.seno-chat-name { color: #061A63; font-size: 14px; font-weight: bold; }
+.seno-chat-last { margin-top: 3px; color: #66738C; font-size: 12px; }
+
+.seno-chat-meta {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-end;
+    gap: 5px;
+    flex: none;
+    color: #8A96AA;
+    font-size: 11px;
+}
+.seno-badge {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    min-width: 18px;
+    height: 18px;
+    padding: 0 5px;
+    border-radius: 9px;
+    background-color: #F29E00;
+    color: #061A63;
+    font-size: 10px;
+    font-weight: bold;
+}
+
+/* --- jendela percakapan (kanan) --- */
+.seno-chat-win {
+    display: flex;
+    flex-direction: column;
+    flex: 1;
+    min-width: 0;
+}
+
+.seno-chat-head {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    padding: 12px 18px;
+    border-bottom: 1px solid #E5EAF3;
+}
+.seno-chat-head h3 { margin: 0; color: #061A63; font-size: 14px; }
+.seno-chat-head small { color: #1E9E6A; font-size: 11px; }
+
+/* kartu produk di atas percakapan */
+.seno-chat-product {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    margin: 12px 18px 0;
+    padding: 10px 12px;
+    border: 1px solid #E5EAF3;
+    border-radius: 10px;
+}
+.seno-chat-product img {
+    width: 46px;
+    height: 46px;
+    flex: none;
+    border-radius: 6px;
+    object-fit: cover;
+}
+.seno-chat-product h4 { margin: 0 0 2px; color: #061A63; font-size: 13px; }
+.seno-chat-product p { margin: 0; color: #66738C; font-size: 11px; }
+.seno-chat-product strong { color: #061A63; font-size: 12px; }
+.seno-chat-product a {
+    flex: none;
+    margin-left: auto;
+    padding: 7px 16px;
+    border-radius: 8px;
+    background-color: #0E44C4;
+    color: #FFFFFF;
+    font-size: 12px;
+    text-decoration: none;
+}
+
+.seno-msgs {
+    display: flex;
+    flex-direction: column;
+    flex: 1;
+    gap: 10px;
+    margin-top: 12px;
+    padding: 16px 18px;
+    overflow-y: auto;
+    background-color: #F5F8FE;
+}
+.seno-day {
+    align-self: center;
+    padding: 2px 12px;
+    border-radius: 10px;
+    background-color: #E5EAF3;
+    color: #66738C;
+    font-size: 11px;
+}
+.seno-msg {
+    max-width: 62%;
+    padding: 9px 12px;
+    font-size: 13px;
+    line-height: 1.5;
+}
+.seno-msg small {
+    display: block;
+    margin-top: 3px;
+    font-size: 10px;
+    opacity: 0.7;
+}
+.seno-msg--me {
+    align-self: flex-end;
+    border-radius: 12px 12px 3px 12px;
+    background-color: #0E44C4;
+    color: #FFFFFF;
+}
+.seno-msg--them {
+    align-self: flex-start;
+    border: 1px solid #E5EAF3;
+    border-radius: 12px 12px 12px 3px;
+    background-color: #FFFFFF;
+    color: #333333;
+}
+
+.seno-chat-input {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    padding: 12px 18px;
+    border-top: 1px solid #E5EAF3;
+    background-color: #FFFFFF;
+}
+.seno-chat-input input {
+    flex: 1;
+    min-width: 0;
+    height: 38px;
+    padding: 0 14px;
+    border: 1px solid #CBD5E1;
+    border-radius: 19px;
+    outline: none;
+    font-size: 13px;
+}
+.seno-chat-btn {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 38px;
+    height: 38px;
+    flex: none;
+    padding: 0;
+    border: none;
+    border-radius: 50%;
+    background-color: #E8F0FE;
+    color: #0E44C4;
+    font-size: 17px;
+    cursor: pointer;
+}
+.seno-chat-btn--send { background-color: #0E44C4; color: #FFFFFF; }
+
+
+/* =====================================
+   7. TRANSAKSI
+===================================== */
+.seno-tabs {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+    margin-bottom: 18px;
+}
+.seno-tab {
+    padding: 8px 16px;
+    border: 1px solid #E5EAF3;
+    border-radius: 18px;
+    background-color: #FFFFFF;
+    color: #0E44C4;
+    font-size: 13px;
+    text-decoration: none;
+    white-space: nowrap;
+}
+.seno-tab:hover { background-color: #E8F0FE; }
+.seno-tab--on {
+    border-color: #0E44C4;
+    background-color: #0E44C4;
+    color: #FFFFFF;
+}
+.seno-tab--on:hover { background-color: #0E44C4; }
+
+.seno-order { margin-bottom: 12px; }
+
+.seno-order-head {
+    display: flex;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 6px 14px;
+    padding: 12px 16px;
+    border-bottom: 1px solid #E5EAF3;
+    color: #66738C;
+    font-size: 12px;
+}
+.seno-order-head b { color: #061A63; font-size: 14px; }
+.seno-order-head .seno-pill { margin-left: auto; }
+
+.seno-pill {
+    padding: 3px 12px;
+    border-radius: 12px;
+    font-size: 11px;
+    font-weight: bold;
+    white-space: nowrap;
+}
+.seno-pill--wait { background-color: #FFF1D6; color: #9A6200; }
+.seno-pill--proc { background-color: #E8F0FE; color: #0E44C4; }
+.seno-pill--ship { background-color: #0E44C4; color: #FFFFFF; }
+.seno-pill--done { background-color: #DDF3E8; color: #157A50; }
+.seno-pill--cancel { background-color: #FCE4E1; color: #B3372B; }
+
+.seno-order-body {
+    display: flex;
+    align-items: center;
+    gap: 16px;
+    padding: 14px 16px;
+}
+.seno-order-body img {
+    width: 72px;
+    height: 72px;
+    flex: none;
+    border-radius: 8px;
+    object-fit: cover;
+}
+.seno-order-body h3 { margin: 0 0 4px; color: #061A63; font-size: 14px; }
+.seno-order-body p { margin: 0 0 4px; color: #66738C; font-size: 12px; }
+.seno-order-body .seno-order-qty { color: #333333; }
+
+.seno-order-total { margin-left: auto; text-align: right; flex: none; }
+.seno-order-total small { display: block; color: #8A96AA; font-size: 11px; }
+.seno-order-total strong { color: #061A63; font-size: 16px; }
+
+.seno-order-foot {
+    display: flex;
+    justify-content: flex-end;
+    flex-wrap: wrap;
+    gap: 8px;
+    padding: 0 16px 14px;
+}
+.seno-btn {
+    padding: 8px 18px;
+    border: 1.5px solid #0E44C4;
+    border-radius: 8px;
+    background-color: #FFFFFF;
+    color: #0E44C4;
+    font-size: 12px;
+    font-weight: bold;
+    text-decoration: none;
+}
+.seno-btn:hover { background-color: #E8F0FE; }
+.seno-btn--fill { background-color: #0E44C4; color: #FFFFFF; }
+.seno-btn--fill:hover { background-color: #0B38A3; }
+
+
+/* =====================================
+   8. RESPONSIVE (Chat & Transaksi)
+===================================== */
+@media (max-width: 1100px) {
+    .seno-chat { height: 640px; }
+    .seno-chat-list { width: 240px; }
+    .seno-msg { max-width: 72%; }
+}
+
+@media (max-width: 750px) {
+    .seno-chat { flex-direction: column; height: auto; }
+    .seno-chat-list {
+        width: 100%;
+        max-height: 230px;
+        border-right: none;
+        border-bottom: 1px solid #E5EAF3;
+    }
+    .seno-msgs { min-height: 320px; }
+    .seno-msg { max-width: 85%; }
+    .seno-order-body { flex-wrap: wrap; }
+    .seno-order-total { margin-left: 0; text-align: left; }
+}
+
+@media (max-width: 600px) {
+    .seno-chat-head,
+    .seno-msgs,
+    .seno-chat-input { padding-left: 12px; padding-right: 12px; }
+    .seno-chat-product { margin: 12px 12px 0; flex-wrap: wrap; }
+    .seno-order-head,
+    .seno-order-body { padding-left: 12px; padding-right: 12px; }
+    .seno-order-foot { padding: 0 12px 14px; }
+    .seno-tabs { flex-wrap: nowrap; overflow-x: auto; padding-bottom: 4px; }
+}
+
+
+/* =====================================
+   9. CHAT FULL LAYAR
+   (chat memenuhi area antara header dan footer)
+===================================== */
+.seno-body--chat {
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh;
+}
+.seno-main--chat {
+    display: flex;
+    flex: 1;
+    max-width: none;
+    min-height: 0;
+    margin: 0;
+    padding: 0;
+}
+.seno-main--chat .seno-chat {
+    flex: 1;
+    min-height: 560px;
+    height: auto;
+    border: none;
+    border-radius: 0;
+    box-shadow: none;
+}
+
+@media (max-width: 750px) {
+    .seno-main--chat { display: block; }
+    .seno-main--chat .seno-chat { min-height: 0; }
+}
+
+
+/* =====================================
+   10. INTERAKSI DETAIL TRANSAKSI
+===================================== */
+.seno-order { transition: box-shadow .2s ease, transform .2s ease; }
+.seno-order:hover { box-shadow: 0 8px 24px rgba(6,26,99,.09); }
+.seno-order-body { cursor: pointer; }
+.seno-order-body img { transition: transform .2s ease; }
+.seno-order-body:hover img { transform: scale(1.035); }
+.seno-order-body h3 { text-decoration: underline; text-decoration-color: transparent; text-underline-offset: 3px; }
+.seno-order-body:hover h3 { text-decoration-color: currentColor; }
+.seno-empty { padding: 28px; text-align: center; color: #66738C; background: #fff; border: 1px dashed #CBD5E1; border-radius: 12px; }
+.seno-detail-overlay { position: fixed; inset: 0; z-index: 1000; display: none; align-items: center; justify-content: center; padding: 18px; background: rgba(10,20,40,.58); }
+.seno-detail-overlay.is-open { display: flex; }
+.seno-detail-modal { position: relative; width: min(680px, 100%); max-height: 90vh; overflow-y: auto; padding: 26px; border-radius: 16px; background: #fff; box-shadow: 0 20px 60px rgba(0,0,0,.22); animation: senoModalIn .2s ease-out; }
+.seno-detail-close { position: absolute; top: 10px; right: 14px; width: 36px; height: 36px; border: 0; border-radius: 50%; background: #F1F4F8; color: #334155; font-size: 26px; cursor: pointer; }
+.seno-detail-top { display: flex; gap: 20px; align-items: flex-start; padding: 12px 24px 20px 0; }
+.seno-detail-top img { width: 190px; height: 170px; object-fit: cover; border-radius: 12px; background: #F3F5F8; }
+.seno-detail-info h2 { margin: 4px 0 10px; color: #061A63; font-size: 21px; }
+.seno-detail-info p { margin: 6px 0; color: #66738C; font-size: 13px; }
+.seno-detail-price { margin-top: 12px !important; color: #0E44C4 !important; font-size: 20px !important; font-weight: 700; }
+.seno-detail-section { margin-top: 16px; padding-top: 15px; border-top: 1px solid #E5EAF3; }
+.seno-detail-section h3 { margin: 0 0 10px; color: #061A63; font-size: 15px; }
+.seno-detail-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; }
+.seno-detail-field { padding: 11px 12px; border-radius: 9px; background: #F7F9FC; }
+.seno-detail-field small { display: block; margin-bottom: 4px; color: #8290A5; font-size: 11px; }
+.seno-detail-field strong { color: #26364F; font-size: 13px; }
+@keyframes senoModalIn { from { opacity: 0; transform: translateY(8px) scale(.98); } to { opacity: 1; transform: translateY(0) scale(1); } }
+@media (max-width: 560px) { .seno-detail-modal { padding: 20px 16px; } .seno-detail-top { flex-direction: column; padding-right: 0; } .seno-detail-top img { width: 100%; height: 190px; } .seno-detail-grid { grid-template-columns: 1fr; } }

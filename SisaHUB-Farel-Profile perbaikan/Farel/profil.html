@@ -1,0 +1,203 @@
+<!DOCTYPE html>
+<html lang="id">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Profil Saya | SisaHUB</title>
+    <link rel="stylesheet" href="umum.css">
+    <link rel="stylesheet" href="profil.css">
+
+    <script src="model-tampilan.js" defer></script>
+</head>
+
+<body class="farel-body">
+
+    <!-- ===== HEADER ===== -->
+    <header class="farel-header">
+        <a class="farel-logo" href="../../SisaHUB-Nazhif/SisaHUB-Nazhif-Beranda/Nazhif/index.html">
+            <img src="../assets/logo.png" alt="Logo SisaHUB">
+            <h1>Sisa<span>HUB</span></h1>
+        </a>
+
+        <!-- Pencarian -->
+        <div class="farel-search">
+            <span>⌕</span>
+            <input type="text" placeholder="Cari barang sisa produksi...">
+        </div>
+
+        <!-- Ikon header -->
+        <div class="farel-icons">
+            <a href="../../SisaHUB-Nazhif/SisaHUB-Nazhif-Beranda/Nazhif/keranjang.html" aria-label="Keranjang"><img src="../assets/cart.svg" alt="Keranjang"></a>
+            <a href="../../SisaHUB-Seno-Notifikasi/seno/notifikasi.html" aria-label="Notifikasi"><img src="../assets/bell.svg" alt="Notifikasi"></a>
+            <a href="../../SisaHUB-Seno-Notifikasi/seno/chat.html" aria-label="Pesan"><img src="../assets/mail.svg" alt="Pesan"></a>
+        </div>
+
+        <!-- Profil -->
+        <a class="farel-user" href="../Farel/profil.html">
+            <img src="../../asset/pp.jpg" alt="Foto Farel">
+            <span>User</span>
+        </a>
+    </header>
+
+    <!-- ===== ISI HALAMAN PROFIL ===== -->
+    <main class="farel-main">
+
+        <!-- Sidebar kiri -->
+        <aside class="farel-sidebar">
+
+            <div class="farel-sidebar-user">
+                <img src="../../asset/pp.jpg" alt="Foto Farel">
+                <div>
+                    <h3>User</h3>
+                    <p>Pengguna SisaHUB</p>
+                </div>
+            </div>
+
+            <!-- Seller Centre dan Customer Service -->
+            <div class="farel-sidebar-info">
+                <div class="farel-service-card">
+                    <h3>Seller Centre</h3>
+                    <p>Kelola barang sisa produksi yang ingin kamu jual.</p>
+                    <a href="../../SisaHUB-SellerCenter/index.html">Kelola Penjualan →</a>
+                </div>
+
+                <div class="farel-service-card">
+                    <h3>Customer Service</h3>
+                    <p>Hubungi kami jika membutuhkan bantuan.</p>
+                    <a href="../../SisaHUB-CustomerService/index.html">Pusat Bantuan →</a>
+                </div>
+            </div>
+
+        </aside>
+
+        <!-- Bagian kanan -->
+        <section class="farel-profile">
+
+            <!-- Tab pengaturan profil -->
+            <div class="farel-tabs">
+                <a href="#" class="selected">Biodata Diri</a>
+                <a href="daftar-alamat.html">Daftar Alamat</a>
+                <a href="pembayaran.html">Pembayaran</a>
+                <a href="rekening-bank.html">Rekening Bank</a>
+                <a href="notifikasi.html">Notifikasi</a>
+                <a href="model-tampilan.html">Mode Tampilan</a>
+                <a href="keamanan.html">Keamanan</a>
+            </div>
+
+            <!-- Isi biodata -->
+            <section class="farel-panel">
+
+                <!-- Foto profil -->
+                <div class="farel-photo-section">
+                    <div class="farel-photo-card">
+                        <div class="farel-photo-preview">
+                            <img src="../../asset/pp.jpg" alt="Foto Farel">
+                        </div>
+
+                        <label for="foto" class="farel-upload-button">Pilih Foto</label>
+                        <input type="file" id="foto" accept=".jpg,.jpeg,.png">
+
+                        <p>
+                            Besar file: maksimum 10 MB.
+                            Ekstensi file yang diperbolehkan:
+                            JPG, JPEG, PNG.
+                        </p>
+                    </div>
+
+                    <button type="button" class="farel-security-button">Buat Kata Sandi</button>
+                    <button type="button" class="farel-security-button">
+                        <span class="lock-icon">
+                            <img alt src="https://lf-web-assets.tokopedia-static.net/obj/tokopedia-web-sg/zeus_v2/de261851.svg"></img>
+                        </span>
+                        PIN SisaHUB
+                    </button>
+                    <button type="button" class="farel-security-button">
+                        <span class="fingerprint-icon">
+                            <img alt src="https://lf-web-assets.tokopedia-static.net/obj/tokopedia-web-sg/zeus_v2/31ab2f41.svg"></img>
+                        </span>
+                        Verifikasi Akun
+                    </button>
+                </div>
+
+                <!-- Form biodata -->
+                <div class="farel-biodata">
+                    <h3>Ubah Biodata Diri</h3>
+
+                    <div class="farel-biodata-row">
+                        <label>Nama</label>
+                        <input type="text" value="Farel Efendi">
+                        <a href="#">Ubah</a>
+                    </div>
+
+                    <div class="farel-biodata-row">
+                        <label>Tanggal Lahir</label>
+                        <input type="date">
+                        <a href="#">Ubah Tanggal Lahir</a>
+                    </div>
+
+                    <div class="farel-biodata-row">
+                        <label>Jenis Kelamin</label>
+                        <select>
+                            <option>Pilih</option>
+                            <option>Laki-laki</option>
+                            <option>Perempuan</option>
+                        </select>
+                        <a href="#">Ubah</a>
+                    </div>
+
+                    <h3 class="farel-contact-heading">Ubah Kontak</h3>
+
+                    <div class="farel-biodata-row">
+                        <label>Email</label>
+                        <input type="email" placeholder="Masukkan email">
+                        <span class="farel-verified">Terverifikasi</span>
+                        <a href="#">Ubah</a>
+                    </div>
+
+                    <div class="farel-biodata-row">
+                        <label>Nomor HP</label>
+                        <input type="tel" placeholder="Masukkan nomor HP">
+                        <span class="farel-verified">Terverifikasi</span>
+                        <a href="#">Ubah</a>
+                    </div>
+
+                    <h3 class="farel-contact-heading">Safe Mode</h3>
+                    <p class="farel-safe-description">
+                        Fitur ini membantu menyaring hasil pencarian
+                        sesuai kebijakan dan batasan usia pengguna.
+                    </p>
+
+                    <div class="farel-safe-mode">
+                        <label>Aktifkan</label>
+                        <input type="checkbox">
+                    </div>
+
+                    <button type="button" class="farel-save-button">Simpan Perubahan</button>
+                </div>
+
+            </section>
+        </section>
+    </main>
+
+    <!-- ===== FOOTER ===== -->
+    <footer class="farel-footer">
+        <div>
+            <h3>Sisa<span>HUB</span></h3>
+            <p>Sisa produksi, jadi nilai baru.</p>
+        </div>
+
+        <div>
+            <h4>Tentang SisaHUB</h4>
+            <p><a href="../../SisaHUB-Nazhif/SisaHUB-Nazhif-Beranda/Nazhif/index.html">Marketplace barang sisa produksi.</a></p>
+        </div>
+
+        <div>
+            <h4>Bantuan</h4>
+            <p><a href="../../../SisaHub-CustomerService/index.html">Customer Service</a></p>
+        </div>
+    </footer>
+
+</body>
+
+</html>

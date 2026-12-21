@@ -1,0 +1,212 @@
+<!DOCTYPE html>
+<html lang="id">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Rekening Bank | SisaHUB</title>
+
+    <link rel="stylesheet" href="umum.css">
+    <link rel="stylesheet" href="rekening-bank.css">
+
+    <script src="model-tampilan.js" defer></script>
+</head>
+
+<body class="farel-body">
+
+    <!-- HEADER -->
+    <header class="farel-header">
+        <a class="farel-logo" href="../../SisaHUB-Nazhif/SisaHUB-Nazhif-Beranda/Nazhif/index.html">
+            <img src="../assets/logo.png" alt="Logo SisaHUB">
+            <h1>Sisa<span>HUB</span></h1>
+        </a>
+
+        <div class="farel-search">
+            <span aria-hidden="true">⌕</span>
+            <input type="text" placeholder="Cari barang sisa produksi..." aria-label="Cari barang">
+        </div>
+
+        <div class="farel-icons">
+            <a href="../../SisaHUB-Nazhif/SisaHUB-Nazhif-Beranda/Nazhif/keranjang.html" aria-label="Keranjang"><img src="../assets/cart.svg" alt=""></a>
+            <a href="../../SisaHUB-Seno-Notifikasi/seno/notifikasi.html" aria-label="Notifikasi"><img src="../assets/bell.svg" alt=""></a>
+            <a href="../../SisaHUB-Seno-Notifikasi/seno/chat.html" aria-label="Pesan"><img src="../assets/mail.svg" alt=""></a>
+        </div>
+
+        <a class="farel-user" href="../../SisaHUB-Farel-Profile perbaikan/Farel/profil.html">
+            <img src="../../asset/pp.jpg" alt="Foto Farel">
+            <span>User</span>
+        </a>
+    </header>
+
+    <!-- MAIN -->
+    <main class="farel-main">
+
+        <!-- SIDEBAR -->
+        <aside class="farel-sidebar">
+
+            <div class="farel-sidebar-user">
+                <img src="../../asset/pp.jpg" alt="Foto Farel">
+                <div>
+                    <h3>User</h3>
+                    <p>Pengguna SisaHUB</p>
+                </div>
+            </div>
+
+            <div class="farel-sidebar-info">
+
+                <div class="farel-service-card">
+                    <h3>Seller Centre</h3>
+                    <p>Kelola barang sisa produksi yang ingin kamu jual.</p>
+                    <a href="../../SisaHUB-SellerCenter/index.html">
+                        Kelola Penjualan →
+                    </a>
+                </div>
+
+                <div class="farel-service-card">
+                    <h3>Customer Service</h3>
+                    <p>Hubungi kami jika membutuhkan bantuan.</p>
+                    <a href="../../SisaHUB-CustomerService/index.html">
+                        Pusat Bantuan →
+                    </a>
+                </div>
+
+            </div>
+        </aside>
+
+        <!-- KONTEN PROFIL -->
+
+        <section class="farel-profile">
+
+            <!-- NAVIGASI TAB -->
+            <nav class="farel-tabs" aria-label="Pengaturan profil">
+                <a href="profil.html">Biodata Diri</a>
+                <a href="daftar-alamat.html">Daftar Alamat</a>
+                <a href="pembayaran.html">Pembayaran</a>
+                <a href="rekening-bank.html" class="selected" aria-current="page">
+                    Rekening Bank
+                </a>
+                <a href="notifikasi.html">Notifikasi</a>
+                <a href="model-tampilan.html">Mode Tampilan</a>
+                <a href="keamanan.html">Keamanan</a>
+            </nav>
+
+            <!-- KONTEN REKENING BANK -->
+            <section class="farel-bank-content">
+
+                <!-- HEADER REKENING -->
+                <div class="farel-bank-header">
+
+                    <div>
+                        <h2>Simpan rekening untuk penarikan saldo</h2>
+                        <p>
+                            Saldo SisaHUB kamu bisa ditarik ke rekening ini.
+                        </p>
+                    </div>
+
+                    <button type="button" class="farel-add-bank" id="tambahRekening">
+                         Tambah Rekening Lain
+                    </button>
+
+                </div>
+
+                <!-- DAFTAR REKENING -->
+                <div class="farel-bank-list" id="daftarRekening">
+                </div>
+
+            </section>
+
+        </section>
+
+    </main>
+
+    <!-- FOOTER -->
+    <footer class="farel-footer">
+
+        <div>
+            <h3>Sisa<span>HUB</span></h3>
+            <p>Sisa produksi, jadi nilai baru.</p>
+        </div>
+
+        <div>
+            <h4>Tentang SisaHUB</h4>
+            <p>
+                <a href="../../SisaHUB-Nazhif/SisaHUB-Nazhif-Beranda/Nazhif/index.html">
+                    Marketplace barang sisa produksi.
+                </a>
+            </p>
+        </div>
+
+        <div>
+            <h4>Bantuan</h4>
+            <p>
+                <a href="../../SisaHUB-CustomerService/index.html">
+                    Customer Service
+                </a>
+            </p>
+        </div>
+
+    </footer>
+    <!-- MODAL TAMBAH REKENING -->
+    <div class="farel-bank-overlay" id="modalRekening">
+        <div class="farel-bank-modal">
+
+            <div class="farel-modal-header">
+                <h2>Mau tambah rekening apa?</h2>
+                <button type="button" id="tutupModal" aria-label="Tutup">&times;</button>
+            </div>
+
+            <!-- PILIH BANK -->
+            <div class="farel-bank-select">
+                <label for="pilihBank">Nama Bank</label>
+                <input type="text" id="pilihBank" placeholder="Pilih Nama Bank" autocomplete="off" readonly>
+                <span class="farel-select-arrow">⌄</span>
+
+                <div class="farel-bank-dropdown" id="dropdownBank">
+                    <input type="text" id="cariBank" placeholder="⌕  Cari Bank" autocomplete="off">
+                    <div id="opsiBank"></div>
+                </div>
+            </div>
+
+            <!-- FORM REKENING -->
+            <div class="farel-bank-form" id="formRekening" hidden>
+
+                <div class="farel-account-input">
+                    <label for="nomorRekening">Nomor Rekening</label>
+
+                    <input type="text" id="nomorRekening" placeholder="Masukkan nomor rekening" inputmode="numeric"
+                        autocomplete="off">
+
+                    <button type="button" id="cekNamaPemilik">
+                        Cek Nama Pemilik
+                    </button>
+                </div>
+
+                <!-- HASIL CEK NAMA -->
+                <div class="farel-owner-result" id="hasilPemilik" hidden>
+                    <span>Nama Pemilik Rekening</span>
+                    <strong id="namaPemilik"></strong>
+                </div>
+
+            </div>
+
+            <!-- INFORMASI -->
+            <div class="farel-bank-disclaimer">
+                <span>ⓘ</span>
+                <p>
+                    Dengan klik tombol di bawah, kamu menyetujui
+                    <a href="#">Syarat & Ketentuan</a> serta
+                    <a href="#">Kebijakan Privasi</a> untuk menambahkan rekening.
+                </p>
+            </div>
+
+            <button type="button" class="farel-submit-bank" id="simpanRekening" disabled>
+                Tambah Rekening
+            </button>
+
+        </div>
+    </div>
+
+    <script src="rekening-bank.js"></script>
+</body>
+
+</html>
